@@ -1,0 +1,1953 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>የሦስተኛ ክፍል አካባቢ ሳይንስ በይነተገናኝ ፈተና | Grade 3 Environmental Science Quiz</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Noto Sans Ethiopic & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans Ethiopic"', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef6ff',
+              100: '#d9eaff',
+              500: '#2563eb',
+              600: '#1d4ed8',
+              700: '#1e40af',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Noto Sans Ethiopic', 'Inter', sans-serif;
+      background: linear-gradient(135deg, #f0f7ff 0%, #e6f4ea 50%, #fef9e7 100%);
+      min-height: 100vh;
+    }
+    .option-card {
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .option-card:not(:disabled):hover {
+      transform: translateY(-2px);
+    }
+    .fade-in {
+      animation: fadeIn 0.35s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Custom scrollbar for question navigator */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-blue-200 selection:text-blue-900">
+
+  <!-- Top Header Banner -->
+  <header class="bg-white/90 backdrop-blur-md border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <!-- Custom SVG Emblem for YT Tutorial Center for Kids -->
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-blue-600 via-indigo-600 to-emerald-500 flex items-center justify-center text-white shadow-md shrink-0">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+          </svg>
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-extrabold text-slate-900 leading-tight">
+            የሦስተኛ ክፍል አካባቢ ሳይንስ ፈተና
+          </h1>
+          <p class="text-xs text-slate-500 font-medium">
+            Grade 3 Environmental Science • Units 1, 2 &amp; 3 (90 Questions)
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <span class="hidden sm:inline-flex items-center gap-1.5 text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200 px-3 py-1.5 rounded-full">
+          <span>📞</span> 0938017837
+        </span>
+        <button onclick="openTeacherDashboard()" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold bg-slate-800 hover:bg-slate-900 text-white px-3.5 py-2 rounded-xl shadow-sm transition cursor-pointer">
+          <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          <span>የመምህር ዳሽቦርድ / Teacher Results</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Toast / Inline Notification Banner (Replaces alert()) -->
+  <div id="toastBanner" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden max-w-md w-[92%] bg-slate-900 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 flex items-center justify-between gap-3">
+    <span id="toastMessage" class="text-sm font-medium"></span>
+    <button onclick="hideToast()" class="text-slate-400 hover:text-white text-lg leading-none">&times;</button>
+  </div>
+
+  <!-- Main Container -->
+  <main class="max-w-5xl mx-auto px-4 py-6 sm:py-8">
+
+    <!-- ==================== 1. START / REGISTRATION SCREEN ==================== -->
+    <section id="startScreen" class="fade-in max-w-2xl mx-auto">
+      <div class="bg-white rounded-3xl shadow-xl border border-slate-100 overflow-hidden">
+        <!-- Hero Top -->
+        <div class="bg-gradient-to-r from-blue-600 via-indigo-600 to-teal-600 p-6 sm:p-8 text-white">
+          <div class="inline-block bg-white/20 backdrop-blur-sm text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3">
+            YT Tutorial Center for Kids
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold mb-2">
+            የሦስተኛ ክፍል አካባቢ ሳይንስ አጠቃላይ ፈተና
+          </h2>
+          <p class="text-blue-100 text-sm sm:text-base leading-relaxed">
+            ምዕራፍ 1 (የክፍለ ከተማችን መገኛ)፣ ምዕራፍ 2 (ሳይንስን መገንዘብ) እና ምዕራፍ 3 (ተፈጥሮአዊ አካባቢ) — ጠቅላላ 90 ጥያቄዎች ከዝርዝር ማብራሪያ ጋር።
+          </p>
+        </div>
+
+        <!-- Student Identification Form -->
+        <div class="p-6 sm:p-8 space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
+            <div class="bg-blue-50 border border-blue-100 rounded-2xl p-3">
+              <div class="text-xl font-extrabold text-blue-700">90</div>
+              <div class="text-xs font-semibold text-slate-600">ጠቅላላ ጥያቄዎች (Total)</div>
+            </div>
+            <div class="bg-emerald-50 border border-emerald-100 rounded-2xl p-3">
+              <div class="text-xl font-extrabold text-emerald-700">3 ምዕራፎች</div>
+              <div class="text-xs font-semibold text-slate-600">Units 1, 2 &amp; 3</div>
+            </div>
+            <div class="bg-amber-50 border border-amber-100 rounded-2xl p-3">
+              <div class="text-xl font-extrabold text-amber-700">ፈጣን እርማት</div>
+              <div class="text-xs font-semibold text-slate-600">Instant Bilingual Feedback</div>
+            </div>
+          </div>
+
+          <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-4 text-xs sm:text-sm text-slate-700 space-y-1.5">
+            <p class="font-bold text-slate-900">📌 የፈተና መመሪያዎች (Quiz Instructions):</p>
+            <ul class="list-disc list-inside space-y-1 text-slate-600">
+              <li>አንዴ የመረጡት መልስ <strong>ሊቀየር አይችልም (Irreversible)</strong>፤ ትክክለኛው መልስና ዝርዝር ማብራሪያ ወዲያውኑ ይታያል።</li>
+              <li>«ቀጣይ / እለፍ (Skip/Next)» እና «ተመለስ (Back)» ቁልፎችን በመጠቀም በጥያቄዎች መካከል መዘዋወር ይችላሉ።</li>
+              <li>በመጨረሻም «ፈተናውን አስረክብ (Submit)» በመጫን ውጤትዎን ማየትና ለመምህር በኢሜይል መላክ ይችላሉ።</li>
+            </ul>
+          </div>
+
+          <form id="studentForm" onsubmit="startQuiz(event)" class="space-y-4">
+            <div>
+              <label for="studentName" class="block text-sm font-bold text-slate-700 mb-1.5">
+                ሙሉ ስም (Full Name) <span class="text-rose-500">*</span>
+              </label>
+              <input
+                type="text"
+                id="studentName"
+                required
+                placeholder="ምሳሌ፦ አበበ ከበደ / Abebe Kebede"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-4 focus:ring-blue-100 outline-none text-slate-900 font-medium transition"
+              />
+            </div>
+
+            <div>
+              <label for="studentId" class="block text-sm font-bold text-slate-700 mb-1.5">
+                የተማሪ መለያ ቁጥር (Student ID Number) <span class="text-rose-500">*</span>
+              </label>
+              <input
+                type="text"
+                id="studentId"
+                required
+                placeholder="ምሳሌ፦ G3-1045"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-4 focus:ring-blue-100 outline-none text-slate-900 font-medium transition"
+              />
+            </div>
+
+            <div>
+              <label for="unitFilter" class="block text-sm font-bold text-slate-700 mb-1.5">
+                የጥያቄዎች ክልል ይምረጡ (Select Scope)
+              </label>
+              <select
+                id="unitFilter"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-4 focus:ring-blue-100 outline-none text-slate-900 font-medium bg-white transition"
+              >
+                <option value="ALL">ሁሉም ምዕራፎች (All Units 1, 2 &amp; 3 — 90 Questions)</option>
+                <option value="1">ምዕራፍ አንድ ብቻ (Unit 1 Only — 30 Questions)</option>
+                <option value="2">ምዕራፍ ሁለት ብቻ (Unit 2 Only — 30 Questions)</option>
+                <option value="3">ምዕራፍ ሦስት ብቻ (Unit 3 Only — 30 Questions)</option>
+              </select>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-extrabold text-base sm:text-lg shadow-lg shadow-blue-500/25 flex items-center justify-center gap-2 transition cursor-pointer"
+            >
+              <span>ፈተናውን ጀምር (Start Quiz)</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ACTIVE QUIZ SCREEN ==================== -->
+    <section id="quizScreen" class="hidden fade-in space-y-5">
+      <!-- Student Info & Live Score Bar -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-4 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 font-extrabold flex items-center justify-center text-sm" id="studentAvatar">
+            ST
+          </div>
+          <div>
+            <div class="font-bold text-slate-900 text-sm sm:text-base" id="displayStudentName">ተማሪ</div>
+            <div class="text-xs text-slate-500 font-medium">መለያ ቁጥር (ID): <span id="displayStudentId" class="text-slate-700 font-semibold">---</span></div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <div class="bg-emerald-50 border border-emerald-200 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold text-emerald-800">
+            ትክክል (Correct): <span id="liveCorrect">0</span>
+          </div>
+          <div class="bg-rose-50 border border-rose-200 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold text-rose-800">
+            ስህተት (Wrong): <span id="liveWrong">0</span>
+          </div>
+          <div class="bg-slate-100 border border-slate-200 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold text-slate-700">
+            የተመለሱ (Answered): <span id="liveAnswered">0</span>/<span id="liveTotal">90</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-4">
+        <div class="flex items-center justify-between text-xs font-bold text-slate-600 mb-2">
+          <span id="unitBadge" class="text-blue-700 bg-blue-50 px-2.5 py-1 rounded-lg border border-blue-200">ምዕራፍ አንድ</span>
+          <span id="progressText">ጥያቄ 1 ከ 90 (1%)</span>
+        </div>
+        <div class="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+          <div id="progressBar" class="bg-gradient-to-r from-blue-600 to-emerald-500 h-full rounded-full transition-all duration-300" style="width: 1%"></div>
+        </div>
+      </div>
+
+      <!-- Question Card -->
+      <div class="bg-white rounded-3xl shadow-lg border border-slate-100 p-5 sm:p-8">
+        <!-- Section & Question Type Tag -->
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <span id="questionTypeBadge" class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">
+            ክፍል አንድ፡ እውነት ወይም ሐሰት
+          </span>
+          <span id="lockStatusBadge" class="text-xs font-semibold text-slate-400">
+            🔓 መልስ ይምረጡ (Select an answer)
+          </span>
+        </div>
+
+        <!-- Question Prompt -->
+        <h3 id="questionText" class="text-lg sm:text-xl font-extrabold text-slate-900 leading-relaxed mb-6">
+          ጥያቄው እዚህ ይታያል...
+        </h3>
+
+        <!-- Matching Context Box (Visible only for Matching questions) -->
+        <div id="matchingHelperBox" class="hidden mb-5 bg-amber-50/70 border border-amber-200 rounded-2xl p-4">
+          <p class="text-xs font-bold text-amber-900 mb-2">
+            🔗 አዛምድ (Matching)፦ ከ «ለ» ሥር ከተዘረዘሩት አማራጮች ትክክለኛውን ቁልፍ ይጫኑ፦
+          </p>
+        </div>
+
+        <!-- Options Container -->
+        <div id="optionsContainer" class="grid grid-cols-1 gap-3">
+          <!-- Dynamically populated buttons -->
+        </div>
+
+        <!-- Instant Bilingual Feedback & Elaboration Panel -->
+        <div id="feedbackPanel" class="hidden mt-6 rounded-2xl border-2 p-5 fade-in">
+          <div class="flex items-start gap-3">
+            <div id="feedbackIcon" class="w-9 h-9 rounded-xl flex items-center justify-center text-lg font-bold shrink-0 mt-0.5">
+              ✓
+            </div>
+            <div class="space-y-2.5 flex-1">
+              <div id="feedbackTitle" class="font-extrabold text-base sm:text-lg">
+                ትክክል ነዎት! (Correct!)
+              </div>
+              <div id="correctAnswerDisplay" class="text-sm font-bold"></div>
+              <div class="pt-2 border-t border-black/10 space-y-2 text-sm leading-relaxed">
+                <div>
+                  <span class="font-bold text-slate-900">🇪🇹 ማብራሪያ (Amharic): </span>
+                  <span id="explanationAm" class="text-slate-800"></span>
+                </div>
+                <div>
+                  <span class="font-bold text-slate-900">🇬🇧 Explanation (English): </span>
+                  <span id="explanationEn" class="text-slate-700"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Controls: Back, Jump/Skip Next, Submit -->
+        <div class="mt-8 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+          <button
+            id="backBtn"
+            onclick="prevQuestion()"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 disabled:opacity-40 disabled:pointer-events-none text-slate-700 font-bold text-sm transition cursor-pointer"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+            <span>ተመለስ (Back)</span>
+          </button>
+
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button
+              id="jumpUnansweredBtn"
+              onclick="jumpToNextUnanswered()"
+              title="ወደ ቀጣዩ ያልተመለሰ ጥያቄ ዝለል"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-xs sm:text-sm transition cursor-pointer"
+            >
+              <span>ያልተመለሰ ዝለል (Jump Unanswered)</span>
+            </button>
+
+            <button
+              id="nextBtn"
+              onclick="nextQuestion()"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-sm transition cursor-pointer"
+            >
+              <span id="nextBtnLabel">ቀጣይ / እለፍ (Next / Skip)</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+
+            <button
+              id="submitQuizBtn"
+              onclick="confirmSubmitQuiz()"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow-md shadow-emerald-600/20 transition cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>ፈተናውን አስረክብ (Submit Quiz)</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Question Grid Palette -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <span class="text-xs font-extrabold text-slate-700">የጥያቄዎች መምረጫ ሰንጠረዥ (Question Navigator)</span>
+          <div class="flex items-center gap-3 text-[11px] font-semibold text-slate-500">
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block"></span> ትክክል</span>
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block"></span> ስህተት</span>
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-slate-200 inline-block"></span> ያልተመለሰ</span>
+          </div>
+        </div>
+        <div id="questionPalette" class="grid grid-cols-10 sm:grid-cols-15 gap-1.5 max-h-40 overflow-y-auto p-1">
+          <!-- Buttons 1..90 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. RESULTS & EMAIL SUBMISSION SCREEN ==================== -->
+    <section id="resultScreen" class="hidden fade-in max-w-3xl mx-auto space-y-6">
+      <div class="bg-white rounded-3xl shadow-xl border border-slate-100 overflow-hidden">
+        <div class="bg-gradient-to-r from-emerald-600 via-teal-600 to-blue-600 p-6 sm:p-8 text-white text-center">
+          <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-sm text-3xl mb-3">
+            🏆
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold mb-1">ፈተናው ተጠናቋል! (Quiz Completed!)</h2>
+          <p class="text-emerald-100 text-sm font-medium">
+            ተማሪ (Student): <span id="resName" class="font-bold text-white"></span> • መለያ (ID): <span id="resId" class="font-bold text-white"></span>
+          </p>
+        </div>
+
+        <div class="p-6 sm:p-8 space-y-6">
+          <!-- Overall Score Display -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+            <div class="bg-blue-50 border border-blue-200 rounded-2xl p-4">
+              <div class="text-2xl sm:text-3xl font-extrabold text-blue-700" id="resScore">0/90</div>
+              <div class="text-xs font-bold text-slate-600 mt-1">ጠቅላላ ውጤት (Score)</div>
+            </div>
+            <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4">
+              <div class="text-2xl sm:text-3xl font-extrabold text-emerald-700" id="resPercent">0%</div>
+              <div class="text-xs font-bold text-slate-600 mt-1">በመቶኛ (Percentage)</div>
+            </div>
+            <div class="bg-rose-50 border border-rose-200 rounded-2xl p-4">
+              <div class="text-2xl sm:text-3xl font-extrabold text-rose-700" id="resWrong">0</div>
+              <div class="text-xs font-bold text-slate-600 mt-1">ስህተቶች (Incorrect)</div>
+            </div>
+            <div class="bg-amber-50 border border-amber-200 rounded-2xl p-4">
+              <div class="text-2xl sm:text-3xl font-extrabold text-amber-700" id="resUnanswered">0</div>
+              <div class="text-xs font-bold text-slate-600 mt-1">ያልተመለሱ (Skipped)</div>
+            </div>
+          </div>
+
+          <!-- Unit-by-Unit Breakdown -->
+          <div class="bg-slate-50 rounded-2xl border border-slate-200 p-4 space-y-3">
+            <h3 class="font-extrabold text-slate-800 text-sm">📊 የየምዕራፉ ውጤት ትንተና (Unit Breakdown)</h3>
+            <div id="unitBreakdownContainer" class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <!-- Send Score via Email to Teacher -->
+          <div class="bg-blue-50/80 border border-blue-200 rounded-2xl p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>
+              <h4 class="font-extrabold text-blue-950 text-sm sm:text-base">
+                ✉️ ውጤትዎን ለመምህር በኢሜይል ይላኩ (Send Score via Email)
+              </h4>
+              <p class="text-xs text-blue-800 mt-0.5">
+                ተቀባይ (Recipient): <span class="font-mono font-bold underline">mesayferedegn2@gmail.com</span>
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
+              <button
+                onclick="sendScoreEmail()"
+                class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-sm shadow-md transition cursor-pointer"
+              >
+                <span>በኢሜይል ላክ (Send Email)</span>
+              </button>
+              <button
+                onclick="copyScoreSummary()"
+                class="inline-flex items-center justify-center gap-1.5 px-3.5 py-3 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-bold text-xs transition cursor-pointer"
+              >
+                <span>ውጤት ቅዳ (Copy)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+            <button
+              onclick="reviewQuiz()"
+              class="px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-900 text-white font-bold text-sm transition cursor-pointer"
+            >
+              መልሶችን እና ማብራሪያዎችን መልሰህ እይ (Review Answers)
+            </button>
+            <div class="flex gap-2">
+              <button
+                onclick="openTeacherDashboard()"
+                class="px-4 py-2.5 rounded-xl bg-indigo-100 hover:bg-indigo-200 text-indigo-800 font-bold text-sm transition cursor-pointer"
+              >
+                የመምህር ዳሽቦርድ (Teacher View)
+              </button>
+              <button
+                onclick="resetToStart()"
+                class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition cursor-pointer"
+              >
+                አዲስ ፈተና (New Attempt)
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. TEACHER RESULTS DASHBOARD MODAL ==================== -->
+    <div id="teacherModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+      <div class="bg-white rounded-3xl shadow-2xl border border-slate-200 max-w-4xl w-full max-h-[88vh] flex flex-col overflow-hidden fade-in">
+        <div class="bg-slate-900 text-white px-6 py-4 flex items-center justify-between">
+          <div>
+            <h3 class="text-lg font-extrabold">👨‍🏫 የመምህር የውጤት መከታተያ ዳሽቦርድ (Teacher Results Dashboard)</h3>
+            <p class="text-xs text-slate-400">የተማሪዎች ዝርዝር፣ የምዕራፍ ውጤቶች እና አጠቃላይ አፈጻጸም</p>
+          </div>
+          <button onclick="closeTeacherDashboard()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 flex items-center justify-center text-xl font-bold cursor-pointer">
+            &times;
+          </button>
+        </div>
+
+        <div class="p-6 overflow-y-auto space-y-5 flex-1">
+          <!-- Summary Metrics -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+              <div class="text-xs font-bold text-slate-500">ጠቅላላ ተፈታኞች (Total Examinees)</div>
+              <div class="text-2xl font-extrabold text-slate-900 mt-1" id="dashTotalStudents">0</div>
+            </div>
+            <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4">
+              <div class="text-xs font-bold text-emerald-700">አማካይ ውጤት (Average Score)</div>
+              <div class="text-2xl font-extrabold text-emerald-900 mt-1" id="dashAvgScore">0%</div>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-2xl p-4">
+              <div class="text-xs font-bold text-blue-700">ከፍተኛ ውጤት (Highest Score)</div>
+              <div class="text-2xl font-extrabold text-blue-900 mt-1" id="dashHighScore">0%</div>
+            </div>
+          </div>
+
+          <!-- Table of Submissions -->
+          <div class="border border-slate-200 rounded-2xl overflow-x-auto">
+            <table class="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr class="bg-slate-100 text-slate-700 text-xs uppercase border-b border-slate-200">
+                  <th class="py-3 px-4 font-extrabold">ተ.ቁ</th>
+                  <th class="py-3 px-4 font-extrabold">ሙሉ ስም (Full Name)</th>
+                  <th class="py-3 px-4 font-extrabold">መለያ (ID)</th>
+                  <th class="py-3 px-4 font-extrabold">ክልል (Scope)</th>
+                  <th class="py-3 px-4 font-extrabold">ውጤት (Score)</th>
+                  <th class="py-3 px-4 font-extrabold">መቶኛ (%)</th>
+                  <th class="py-3 px-4 font-extrabold">ቀን/ሰዓት</th>
+                </tr>
+              </thead>
+              <tbody id="teacherTableBody" class="divide-y divide-slate-100">
+                <!-- Rows populated dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="bg-slate-50 border-t border-slate-200 px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+          <button onclick="clearTeacherRecords()" class="text-xs font-bold text-rose-600 hover:text-rose-800 px-3 py-2 rounded-lg hover:bg-rose-50 transition cursor-pointer">
+            መዝገቦችን አጽዳ (Clear Records)
+          </button>
+          <div class="flex gap-2">
+            <button onclick="exportTeacherCSV()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-sm transition cursor-pointer">
+              CSV አውርድ (Export CSV)
+            </button>
+            <button onclick="closeTeacherDashboard()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-900 text-white font-bold text-xs transition cursor-pointer">
+              ዝጋ (Close)
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Custom Confirmation Modal for Submitting Early -->
+    <div id="submitConfirmModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+      <div class="bg-white rounded-3xl shadow-2xl border border-slate-200 max-w-md w-full p-6 space-y-4 fade-in">
+        <h3 class="text-lg font-extrabold text-slate-900">ፈተናውን ለማስረከብ እርግጠኛ ነዎት?</h3>
+        <p id="submitConfirmText" class="text-sm text-slate-600 leading-relaxed"></p>
+        <div class="flex justify-end gap-2.5 pt-2">
+          <button onclick="closeSubmitConfirm()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm cursor-pointer">
+            ተመለስ (Cancel)
+          </button>
+          <button onclick="finalizeSubmission()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm cursor-pointer">
+            አዎ፣ አስረክብ (Yes, Submit)
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script>
+    // =========================================================================
+    // COMPLETE QUESTION BANK (ALL 90 QUESTIONS: UNITS 1, 2 & 3)
+    // =========================================================================
+    const ALL_QUESTIONS = [
+      // ==================== UNIT 1 (30 QUESTIONS) ====================
+      // Part 1: True / False (1-5)
+      {
+        id: 1, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "1. አንጻራዊ መገኛ ማለት አንድ ነገር የት እንደሚገኝ በአካባቢው ካሉ ታዋቂ ቦታዎች አንጻር የምንገልጽበት ዘዴ ነው።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 0,
+        am: "ትክክል ነው! አንጻራዊ መገኛ አንድን ቦታ ወይም ነገር በአካባቢው ከሚገኙ ታዋቂ ሕንፃዎች፣ ወንዞች፣ መንገዶች ወይም አዋሳኝ ቦታዎች ጋር በማነጻጸርና አራቱን መሠረታዊ አቅጣጫዎች በመጠቀም የምንገልጽበት ዘዴ ነው።",
+        en: "True! Relative location is a method of describing where a place or object is located by comparing it to well-known landmarks (such as buildings, rivers, roads, or neighboring areas) and using cardinal directions."
+      },
+      {
+        id: 2, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "2. ሁሉም ተጓዳኝ መስመሮች ከሰሜን ወደ ደቡብ ይሰመራሉ።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 1,
+        am: "ሐሰት ነው! ከሰሜን ወደ ደቡብ የሚሰመሩት «ቋሚ መስመሮች (Meridians)» ናቸው። «ተጓዳኝ መስመሮች (Parallels)» ግን እርስ በርሳቸው የማይቋረጡ ሲሆኑ ከምዕራብ ወደ ምሥራቅ (በአግድም) ይሰመራሉ።",
+        en: "False! Lines drawn from North to South are called Meridians (ቋሚ መስመሮች). Parallels (ተጓዳኝ መስመሮች) run horizontally from West to East and never intersect each other."
+      },
+      {
+        id: 3, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "3. በአዲስ አበባ ከተማ አስተዳደር ውስጥ ዐሥራ አንድ ክፍለ ከተሞች ይገኛሉ።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 0,
+        am: "እውነት ነው! በአዲስ አበባ ከተማ አስተዳደር 11 ክፍለ ከተሞች ይገኛሉ፤ እነሱም፦ ለሚ ኩራ፣ ልደታ፣ ቂርቆስ፣ ቦሌ፣ ንፋስ ስልክ ላፍቶ፣ አራዳ፣ አቃቂ ቃሊቲ፣ አዲስ ከተማ፣ ኮልፌ ቀራኒዮ፣ የካ እና ጉለሌ ናቸው።",
+        en: "True! Addis Ababa City Administration is divided into 11 sub-cities: Lemi Kura, Lideta, Kirkos, Bole, Nifas Silk Lafto, Arada, Akaki Kality, Addis Ketema, Kolfe Keranio, Yeka, and Gullele."
+      },
+      {
+        id: 4, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "4. የምድር ወገብ መሬትን ምሥራቃዊና ምዕራባዊ ንፍቀ ክበብ በማለት እኩል ይከፍላል።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 1,
+        am: "ሐሰት ነው! የምድር ወገብ (0° ኬክሮስ) መሬትን «ሰሜናዊና ደቡባዊ ንፍቀ ክበብ» በማለት እኩል ይከፍላል። መሬትን ምሥራቃዊና ምዕራባዊ ንፍቀ ክበብ የሚከፍለው ዜሮ ዲግሪ ኬንትሮስ (መነሻ ዋልታ) ነው።",
+        en: "False! The Equator (0° latitude) divides the Earth equally into Northern and Southern Hemispheres. The Prime Meridian (0° longitude) divides the Earth into Eastern and Western Hemispheres."
+      },
+      {
+        id: 5, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "5. የጎግል ካርታ መፈለጊያ መተግበሪያ የአንድን ቦታ ትክክለኛ መገኛ በቀላሉ ለማግኘት ይጠቅማል።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 0,
+        am: "እውነት ነው! የጎግል ካርታ መፈለጊያ መተግበሪያ (Google Maps) ሰዎች ማግኘት የሚፈልጉትን ቦታ በፍጥነትና በቀላሉ የት እንደሚገኝ ለማመልከት የሚያገለግል ዘመናዊ መተግበሪያ ነው።",
+        en: "True! The Google Maps application helps users quickly and easily locate the exact position of places they are looking for."
+      },
+      // Part 2: Matching (6-10)
+      {
+        id: 6, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "6. ከመነሻ ዋልታ በስተምሥራቅና በስተምዕራብ የሚለካ ልኬት",
+        options: ["ሀ. የምድር ወገብ", "ለ. ኬንትሮስ", "ሐ. ጉለሌ", "መ. መነሻ ዋልታ", "ሠ. ኬክሮስ"],
+        answer: 1,
+        am: "ትክክለኛው መልስ «ለ. ኬንትሮስ» ነው። ኬንትሮስ (Longitude) ከመነሻ ዋልታ (0°) በስተምሥራቅና በስተምዕራብ በቋሚ መስመሮች መካከል ያለውን ርቀት በዲግሪ የሚለካ ነው።",
+        en: "The correct match is 'ለ. ኬንትሮስ (Longitude)'. Longitude measures the angular distance in degrees East and West of the Prime Meridian."
+      },
+      {
+        id: 7, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "7. ከምድር ወገብ ሰሜንና ደቡብ የሚለካ ልኬት",
+        options: ["ሀ. የምድር ወገብ", "ለ. ኬንትሮስ", "ሐ. ጉለሌ", "መ. መነሻ ዋልታ", "ሠ. ኬክሮስ"],
+        answer: 4,
+        am: "ትክክለኛው መልስ «ሠ. ኬክሮስ» ነው። ኬክሮስ (Latitude) ከምድር ወገብ (0°) ወደ ሰሜንና ወደ ደቡብ በተጓዳኝ መስመሮች መካከል ያለውን ርቀት በዲግሪ የሚለካ ነው።",
+        en: "The correct match is 'ሠ. ኬክሮስ (Latitude)'. Latitude measures the distance in degrees North and South from the Equator."
+      },
+      {
+        id: 8, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "8. ዜሮ ዲግሪ ኬንትሮስ (ፕራይም ሜሪዲያን)",
+        options: ["ሀ. የምድር ወገብ", "ለ. ኬንትሮስ", "ሐ. ጉለሌ", "መ. መነሻ ዋልታ", "ሠ. ኬክሮስ"],
+        answer: 3,
+        am: "ትክክለኛው መልስ «መ. መነሻ ዋልታ» ነው። ዜሮ ዲግሪ ኬንትሮስ መነሻ ዋልታ (Prime Meridian) በመባል የሚታወቅ ሲሆን መሬትን ምሥራቃዊና ምዕራባዊ ንፍቀ ክበብ ይከፍላል።",
+        en: "The correct match is 'መ. መነሻ ዋልታ (Prime Meridian)'. Zero degrees longitude is called the Prime Meridian, dividing Earth into Eastern and Western hemispheres."
+      },
+      {
+        id: 9, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "9. ዜሮ ዲግሪ ኬክሮስ",
+        options: ["ሀ. የምድር ወገብ", "ለ. ኬንትሮስ", "ሐ. ጉለሌ", "መ. መነሻ ዋልታ", "ሠ. ኬክሮስ"],
+        answer: 0,
+        am: "ትክክለኛው መልስ «ሀ. የምድር ወገብ» ነው። የምድር ወገብ (Equator) ዜሮ ዲግሪ ኬክሮስ ሲሆን መሬትን ሰሜናዊና ደቡባዊ ንፍቀ ክበብ በማለት እኩል ይከፍላል።",
+        en: "The correct match is 'ሀ. የምድር ወገብ (Equator)'. The Equator is 0° latitude and divides the Earth into Northern and Southern hemispheres."
+      },
+      {
+        id: 10, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "10. በአዲስ አበባ ሰሜናዊ ክፍል የሚገኝ ክፍለ ከተማ",
+        options: ["ሀ. የምድር ወገብ", "ለ. ኬንትሮስ", "ሐ. ጉለሌ", "መ. መነሻ ዋልታ", "ሠ. ኬክሮስ"],
+        answer: 2,
+        am: "ትክክለኛው መልስ «ሐ. ጉለሌ» ነው። በአዲስ አበባ ካርታ መሠረት ጉለሌ እና የካ ክፍለ ከተሞች በሰሜናዊ አዲስ አበባ ይገኛሉ።",
+        en: "The correct match is 'ሐ. ጉለሌ (Gullele)'. Gullele and Yeka sub-cities are located in the northern part of Addis Ababa."
+      },
+      // Part 3: Multiple Choice (11-30)
+      {
+        id: 11, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "11. ከሚከተሉት ውስጥ መሠረታዊ አቅጣጫ ያልሆነው የቱ ነው?",
+        options: ["ሰሜን", "ምሥራቅ", "መሐል", "ደቡብ"],
+        answer: 2,
+        am: "አራቱ መሠረታዊ አቅጣጫዎች ሰሜን፣ ደቡብ፣ ምሥራቅና ምዕራብ ናቸው። «መሐል» መሠረታዊ አቅጣጫ አይደለም።",
+        en: "The four cardinal directions are North, South, East, and West. 'Center (መሐል)' is not a cardinal direction."
+      },
+      {
+        id: 12, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "12. የተለያዩ ወረዳዎችን የያዘ የአስተዳደር እርከን ምን ይባላል?",
+        options: ["ቀበሌ", "ክፍለ ከተማ", "ክልል", "ዞን"],
+        answer: 1,
+        am: "ክፍለ ከተማ የተለያዩ ወረዳዎችን አንድ ላይ አጠቃሎ የያዘ የከተማ አስተዳደር እርከን ነው።",
+        en: "A Sub-city (ክፍለ ከተማ) is an administrative tier composed of multiple Woredas (districts)."
+      },
+      {
+        id: 13, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "13. ኬክሮስና ኬንትሮስን በመጠቀም የአንድን ነገር ትክክለኛ መገኛ የምናመለክትበት ዘዴ ምን ይባላል?",
+        options: ["አንጻራዊ መገኛ", "ፍጹማዊ መገኛ", "መሠረታዊ አቅጣጫ", "ንድፍ ካርታ"],
+        answer: 1,
+        am: "ፍጹማዊ መገኛ (Absolute Location) ማለት የሀሳብ መስመሮችን (ኬክሮስና ኬንትሮስን) በመጠቀም የአንድን ቦታ ትክክለኛ መገኛ በዲግሪ የምናመለክትበት ዘዴ ነው።",
+        en: "Absolute location (ፍጹማዊ መገኛ) uses latitude and longitude coordinates to pinpoint the exact position of a place on Earth."
+      },
+      {
+        id: 14, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "14. ኬንትሮስ ከዜሮ ዲግሪ መነሻ ዋልታ ወደ ምሥራቅና ወደ ምዕራብ በአጠቃላይ ስንት ዲግሪ ይለካል?",
+        options: ["90 ዲግሪ", "180 ዲግሪ", "270 ዲግሪ", "360 ዲግሪ"],
+        answer: 3,
+        am: "ኬንትሮስ ከመነሻ ዋልታ (0°) ወደ ምሥራቅ 180 ዲግሪ እና ወደ ምዕራብ 180 ዲግሪ ስለሚለካ በአጠቃላይ 360 ዲግሪ ይለካል።",
+        en: "Longitude is measured 180° East and 180° West from the Prime Meridian, totaling 360 degrees."
+      },
+      {
+        id: 15, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "15. ኬክሮስ ከምድር ወገብ ወደ ሰሜንና ወደ ደቡብ በአጠቃላይ ስንት ዲግሪ ይለካል?",
+        options: ["180 ዲግሪ", "360 ዲግሪ", "90 ዲግሪ", "120 ዲግሪ"],
+        answer: 0,
+        am: "ኬክሮስ ከምድር ወገብ (0°) ወደ ሰሜን 90 ዲግሪ እና ወደ ደቡብ 90 ዲግሪ ስለሚለካ በአጠቃላይ 180 ዲግሪ ይለካል።",
+        en: "Latitude is measured 90° North and 90° South from the Equator, totaling 180 degrees."
+      },
+      {
+        id: 16, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "16. ተመሳሳይ ኬንትሮስ ያላቸውን ቦታዎች የሚያገናኝ የሀሳብ መስመር ምን ይባላል?",
+        options: ["ተጓዳኝ መስመር", "ቋሚ መስመር", "የምድር ወገብ", "አግድም መስመር"],
+        answer: 1,
+        am: "ቋሚ መስመር (Meridian) በካርታ ወይም በሉል ላይ ከሰሜን ወደ ደቡብ የሚሰመርና ተመሳሳይ ኬንትሮስ ያላቸውን ቦታዎች የሚያገናኝ የሀሳብ መስመር ነው።",
+        en: "A Meridian (ቋሚ መስመር) is an imaginary line running from North to South that connects points of equal longitude."
+      },
+      {
+        id: 17, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "17. ተመሳሳይ ኬክሮስ ያላቸውን ቦታዎች የሚያገናኙ የሀሳብ መስመሮች ምን ይባላሉ?",
+        options: ["ቋሚ መስመሮች", "ተጓዳኝ መስመሮች", "መነሻ ዋልታ", "የኬንትሮስ መስመሮች"],
+        answer: 1,
+        am: "ተጓዳኝ መስመሮች (Parallels) እርስ በርሳቸው የማይቋረጡና ተመሳሳይ ኬክሮስ ያላቸውን ቦታዎች የሚያገናኙ የሀሳብ መስመሮች ናቸው።",
+        en: "Parallels (ተጓዳኝ መስመሮች) are imaginary horizontal lines that run parallel to the Equator and connect points of equal latitude."
+      },
+      {
+        id: 18, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "18. ከሚከተሉት ክፍለ ከተሞች ውስጥ በመሐል አዲስ አበባ የሚገኘው የቱ ነው?",
+        options: ["አቃቂ ቃሊቲ", "ጉለሌ", "ልደታ", "ለሚ ኩራ"],
+        answer: 2,
+        am: "አራዳ፣ ልደታ፣ ቂርቆስና አዲስ ከተማ በመሐል አዲስ አበባ የሚገኙ ክፍለ ከተሞች ናቸው።",
+        en: "Arada, Lideta, Kirkos, and Addis Ketema are located in central Addis Ababa."
+      },
+      {
+        id: 19, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "19. ንፋስ ስልክ ላፍቶ እና አቃቂ ቃሊቲ በየትኛው የአዲስ አበባ አቅጣጫ ይገኛሉ?",
+        options: ["ሰሜናዊ", "ደቡባዊ", "ምሥራቃዊ", "ምዕራባዊ"],
+        answer: 1,
+        am: "ንፋስ ስልክ ላፍቶ እና አቃቂ ቃሊቲ ክፍለ ከተሞች የአዲስ አበባ ደቡባዊ ክፍሎች ናቸው።",
+        en: "Nifas Silk Lafto and Akaki Kality sub-cities are located in the southern part of Addis Ababa."
+      },
+      {
+        id: 20, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "20. የአዲስ አበባ ምዕራባዊ ክፍል የሆነው ክፍለ ከተማ የቱ ነው?",
+        options: ["ቦሌ", "የካ", "ኮልፌ ቀራኒዮ", "ቂርቆስ"],
+        answer: 2,
+        am: "ኮልፌ ቀራኒዮ ክፍለ ከተማ የአዲስ አበባ ምዕራባዊ ክፍል ነው።",
+        en: "Kolfe Keranio sub-city forms the western part of Addis Ababa."
+      },
+      {
+        id: 21, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "21. ቦሌ እና ለሚ ኩራ ክፍለ ከተሞች በየትኛው የአዲስ አበባ አቅጣጫ ይገኛሉ?",
+        options: ["ምሥራቃዊ", "ምዕራባዊ", "ሰሜናዊ", "ደቡባዊ"],
+        answer: 0,
+        am: "ቦሌ እና ለሚ ኩራ ክፍለ ከተሞች የአዲስ አበባ ምሥራቃዊ ክፍሎች ናቸው።",
+        en: "Bole and Lemi Kura sub-cities are located in the eastern part of Addis Ababa."
+      },
+      {
+        id: 22, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "22. ከሚከተሉት ውስጥ የካ ክፍለ ከተማ የሚገኝበት አቅጣጫ የቱ ነው?",
+        options: ["ደቡብ", "ሰሜን", "ምዕራብ", "መሐል"],
+        answer: 1,
+        am: "የካ እና ጉለሌ ክፍለ ከተሞች የአዲስ አበባ ሰሜናዊ ክፍሎች ናቸው።",
+        en: "Yeka and Gullele sub-cities are situated in the northern part of Addis Ababa."
+      },
+      {
+        id: 23, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "23. በክፍለ ከተማችን ውስጥ ከሚገኙ ቁልፍ ቦታዎች መካከል የማይመደበው የቱ ነው?",
+        options: ["ጤና ጣቢያ", "ፖሊስ ጣቢያ", "ትምህርት ቤት", "ውቅያኖስ"],
+        answer: 3,
+        am: "ጤና ጣቢያ፣ ፖሊስ ጣቢያ፣ ትምህርት ቤትና ወረዳ ጽ/ቤቶች በክፍለ ከተማችን ውስጥ የሚገኙ ቁልፍ ቦታዎች ሲሆኑ ውቅያኖስ ግን በክፍለ ከተማችን አይገኝም።",
+        en: "Health centers, police stations, schools, and woreda offices are key landmarks in our sub-city, whereas an ocean is not."
+      },
+      {
+        id: 24, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "24. የአንድን ቦታ አንጻራዊ መገኛ ለመግለጽ ከሚረዱ ነገሮች አንዱ የቱ ነው?",
+        options: ["ታዋቂ ሕንፃዎች", "ኬክሮስ", "ኬንትሮስ", "ዲግሪ"],
+        answer: 0,
+        am: "አንጻራዊ መገኛን ለመግለጽ ታዋቂ ሕንፃዎች፣ ወንዞች፣ መንገዶችና አዋሳኝ ቦታዎችን እንጠቀማለን። ኬክሮስ፣ ኬንትሮስና ዲግሪ ለፍጹማዊ መገኛ ያገለግላሉ።",
+        en: "Famous buildings, rivers, and roads help describe relative location. Latitude, longitude, and degrees are used for absolute location."
+      },
+      {
+        id: 25, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "25. ስለ ተጓዳኝ መስመሮች ትክክል የሆነው ሐሳብ የቱ ነው?",
+        options: ["እርስ በርሳቸው ይቋረጣሉ", "ከምዕራብ ወደ ምሥራቅ ይሰመራሉ", "ከሰሜን ወደ ደቡብ ይሰመራሉ", "360 ዲግሪ ይለካሉ"],
+        answer: 1,
+        am: "ሁሉም ተጓዳኝ መስመሮች (Parallels) እርስ በርሳቸው የማይቋረጡ ሲሆኑ ከምዕራብ ወደ ምሥራቅ ወይም ከምሥራቅ ወደ ምዕራብ ይሰመራሉ።",
+        en: "All parallels (lines of latitude) never intersect and are drawn horizontally from West to East."
+      },
+      {
+        id: 26, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "26. ስለ ጎግል ካርታ መፈለጊያ መተግበሪያ ጥቅም ትክክል የሆነው የቱ ነው?",
+        options: ["የቦታውን መገኛ ይነግረናል", "በፍጥነት መልስ ይሰጠናል", "ቦታን በቀላሉ ያመለክታል", "ሁሉም መልስ ናቸው"],
+        answer: 3,
+        am: "የጎግል ካርታ መተግበሪያ የአንድን ቦታ ትክክለኛ መገኛ ይነግረናል፣ ለምንጠይቀው ጥያቄ በፍጥነት መልስ ይሰጠናል እንዲሁም ቦታውን በቀላሉ ያመለክታል።",
+        en: "Google Maps tells us the exact location of a place, responds quickly to our searches, and easily guides us to destinations—so all options are correct."
+      },
+      {
+        id: 27, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "27. ከሚከተሉት ውስጥ በመሐል አዲስ አበባ የማይገኘው ክፍለ ከተማ የቱ ነው?",
+        options: ["አራዳ", "አዲስ ከተማ", "ቂርቆስ", "ቦሌ"],
+        answer: 3,
+        am: "አራዳ፣ አዲስ ከተማ፣ ቂርቆስና ልደታ በመሐል አዲስ አበባ የሚገኙ ሲሆን ቦሌ ግን በምሥራቅ አዲስ አበባ ይገኛል።",
+        en: "Arada, Addis Ketema, and Kirkos are in central Addis Ababa, whereas Bole is located in eastern Addis Ababa."
+      },
+      {
+        id: 28, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "28. ቋሚ መስመሮች ከየት ወደ የት ይሰመራሉ?",
+        options: ["ከምሥራቅ ወደ ምዕራብ", "ከሰሜን ወደ ደቡብ", "ከምዕራብ ወደ ምሥራቅ", "በአግድም"],
+        answer: 1,
+        am: "ሁሉም ቋሚ መስመሮች (Meridians) ከሰሜን ዋልታ ወደ ደቡብ ዋልታ በቁመት ይሰመራሉ።",
+        en: "All meridians (lines of longitude) are drawn vertically from North to South."
+      },
+      {
+        id: 29, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "29. በክፍለ ከተማችን የሚገኙ ቁልፍ ቦታዎችን ፍጹማዊ መገኛ ለማመልከት ምን እንጠቀማለን?",
+        options: ["ኬክሮስና ኬንትሮስ", "ታዋቂ ወንዞችን", "ዋና መንገዶችን", "ትላልቅ ሕንፃዎችን"],
+        answer: 0,
+        am: "የማንኛውንም ቦታ ፍጹማዊ መገኛ ለማወቅና ለማመልከት በካርታ ላይ ያሉትን ኬክሮስና ኬንትሮስ መስመሮች እንጠቀማለን።",
+        en: "To indicate the absolute location of key places in our sub-city, we use latitude and longitude coordinates."
+      },
+      {
+        id: 30, unit: 1, unitTitle: "ምዕራፍ አንድ፡ የክፍለ ከተማችን መገኛ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "30. ከሚከተሉት ውስጥ የአዲስ አበባ ክፍለ ከተማ ያልሆነው የቱ ነው?",
+        options: ["አራዳ", "አዳማ", "ጉለሌ", "ልደታ"],
+        answer: 1,
+        am: "አራዳ፣ ጉለሌ እና ልደታ የአዲስ አበባ ክፍለ ከተሞች ሲሆኑ አዳማ ግን በኦሮሚያ ክልል የምትገኝ ከተማ ናት።",
+        en: "Arada, Gullele, and Lideta are sub-cities of Addis Ababa, whereas Adama is a city in the Oromia region."
+      },
+
+      // ==================== UNIT 2 (30 QUESTIONS) ====================
+      // Part 1: True / False (31-35 -> Q1-5 of Unit 2)
+      {
+        id: 31, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "1. ጤናማ ምግብ ማለት ከበሽታ አምጪ ተህዋስያንና ከጎጂ ነገሮች ነፃ የሆነ ምግብ ነው።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 0,
+        am: "እውነት ነው! ጤናማ ምግብ ከበሽታ አምጪ ተህዋስያንና ከጎጂ ነገሮች ነፃ የሆነ፣ ያልተለመደ ጠረን፣ ጣዕምና መልክ የሌለው ለሰውነታችን ጠቃሚ ምግብ ነው።",
+        en: "True! Healthy food is free from disease-causing germs and harmful substances, and has no unusual smell, taste, or spoiled appearance."
+      },
+      {
+        id: 32, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "2. አትክልትና ፍራፍሬዎች ለሰውነታችን ጉልበትና ሙቀት የሚሰጡ ዋና ምግቦች ናቸው።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 1,
+        am: "ሐሰት ነው! የአትክልትና ፍራፍሬዎች ዋና ጥቅም ሰውነታችንን «ከበሽታ መከላከል» ነው። ለሰውነታችን ጉልበትና ሙቀት የሚሰጡት ደግሞ «እህልና ጥራጥሬዎች» ናቸው።",
+        en: "False! The primary function of fruits and vegetables is to protect the body against diseases. Grains and cereals are the primary providers of energy and warmth."
+      },
+      {
+        id: 33, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "3. የአካል ጉዳተኝነት በሽታ ሳይሆን በተፈጥሮ ወይም በአደጋ ሊከሰት የሚችል ጉዳት ነው።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 0,
+        am: "እውነት ነው! የአካል ጉዳተኝነት በሽታ ወይም ሕመም አይደለም፤ በተፈጥሮ ወይም በአደጋ በማንኛውም ሰው ላይ ሊከሰት የሚችል ጉዳት በመሆኑ አካል ጉዳተኞችን ማክበርና ማገዝ ይገባናል።",
+        en: "True! Disability is not a disease or illness; it is an impairment that can happen naturally or by accident, and persons with disabilities deserve full respect and support."
+      },
+      {
+        id: 34, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "4. ጋዝ ውስን የሆነ ቅርፅም ሆነ ውስን የሆነ ይዘት የለውም።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 0,
+        am: "እውነት ነው! የጋዝ ቅንጣጢቶች በጣም የተራራቁ ስለሆኑ ውስን የሆነ ቅርፅም ሆነ ውስን የሆነ ይዘት የለውም፤ የተቀመጠበትን ዕቃ ሙሉ በሙሉ ይሞላል።",
+        en: "True! Because gas particles are far apart and move freely, gases have neither a definite shape nor a definite volume."
+      },
+      {
+        id: 35, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "5. እፅዋት ምግባቸውን ለማዘጋጀትና ለዕድገታቸው የፀሐይ ብርሃን ያስፈልጋቸዋል።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 0,
+        am: "እውነት ነው! እፅዋት የፀሐይ ብርሃንን ተጠቅመው ምግባቸውን ያዘጋጃሉ፣ ያድጋሉ። ብርሃን ያላገኘ እፅዋት ይጠወልጋል።",
+        en: "True! Plants need sunlight to make their own food and grow healthy. Without sunlight, plants wither and cannot survive."
+      },
+      // Part 2: Matching (36-40 -> Q6-10 of Unit 2)
+      {
+        id: 36, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "6. ፈሳሽ ወደ ጋዝ የሚለወጥበት ሂደት",
+        options: ["ሀ. ቅልጠት", "ለ. ኮሌራ", "ሐ. ፀሐይ", "መ. ትነት", "ሠ. ብርደት"],
+        answer: 3,
+        am: "ትክክለኛው መልስ «መ. ትነት» ነው። ፈሳሽ ውሃ ሲሞቅ ወይም ሲፈላ ወደ እንፋሎት (ጋዝ) የሚለወጥበት ሂደት ትነት (Evaporation) ይባላል።",
+        en: "The correct match is 'መ. ትነት (Evaporation)'. Evaporation is the process by which a liquid changes into a gas when heated."
+      },
+      {
+        id: 37, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "7. ጠጣር ወደ ፈሳሽ የሚለወጥበት ሂደት",
+        options: ["ሀ. ቅልጠት", "ለ. ኮሌራ", "ሐ. ፀሐይ", "መ. ትነት", "ሠ. ብርደት"],
+        answer: 0,
+        am: "ትክክለኛው መልስ «ሀ. ቅልጠት» ነው። ጠጣር የሆነ በረዶ ሙቀት ሲያገኝ ወደ ፈሳሽ ውሃ የሚለወጥበት ሂደት ቅልጠት (Melting) ይባላል።",
+        en: "The correct match is 'ሀ. ቅልጠት (Melting)'. Melting is the process by which a solid turns into a liquid when heated."
+      },
+      {
+        id: 38, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "8. ፈሳሽ ወደ ጠጣር የሚለወጥበት ሂደት",
+        options: ["ሀ. ቅልጠት", "ለ. ኮሌራ", "ሐ. ፀሐይ", "መ. ትነት", "ሠ. ብርደት"],
+        answer: 4,
+        am: "ትክክለኛው መልስ «ሠ. ብርደት» ነው። ፈሳሽ ውሃ በጣም ሲቀዘቅዝ ወደ ጠጣር በረዶ የሚለወጥበት ሂደት ብርደት (Freezing) ይባላል።",
+        en: "The correct match is 'ሠ. ብርደት (Freezing)'. Freezing is the process by which a liquid turns into a solid when cooled."
+      },
+      {
+        id: 39, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "9. በንፅሕና ጉድለት የሚመጣ ተዛማች በሽታ",
+        options: ["ሀ. ቅልጠት", "ለ. ኮሌራ", "ሐ. ፀሐይ", "መ. ትነት", "ሠ. ብርደት"],
+        answer: 1,
+        am: "ትክክለኛው መልስ «ለ. ኮሌራ» ነው። ኮሌራ በንፅሕና ጉድለትና በተበከለ ምግብ ወይም ውሃ የሚመጣ አጣዳፊና ተዛማች የተቅማጥና ትውከት በሽታ ነው።",
+        en: "The correct match is 'ለ. ኮሌራ (Cholera)'. Cholera is an acute contagious diarrheal disease caused by poor hygiene and contaminated food or water."
+      },
+      {
+        id: 40, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "10. የተፈጥሮ የብርሃን ምንጭ",
+        options: ["ሀ. ቅልጠት", "ለ. ኮሌራ", "ሐ. ፀሐይ", "መ. ትነት", "ሠ. ብርደት"],
+        answer: 2,
+        am: "ትክክለኛው መልስ «ሐ. ፀሐይ» ነው። ፀሐይ፣ ጨረቃና ክዋክብት የተፈጥሮ የብርሃን ምንጮች ሲሆኑ ፀሐይ ዋነኛዋና በነፃ የምትገኝ የጉልበት ምንጭ ናት።",
+        en: "The correct match is 'ሐ. ፀሐይ (Sun)'. The Sun, Moon, and stars are natural light sources, with the Sun being our primary source of light and energy."
+      },
+      // Part 3: Multiple Choice (41-60 -> Q11-30 of Unit 2)
+      {
+        id: 41, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "11. አካላዊ፣ አእምሮአዊና ማኅበራዊ ደኅንነት ምን ይባላል?",
+        options: ["ምግብ", "ጤና", "ንፅሕና", "ጉልበት"],
+        answer: 1,
+        am: "ጤና (Health) ማለት የበሽታ አለመኖር ብቻ ሳይሆን የተሟላ አካላዊ፣ አእምሮአዊና ማኅበራዊ ደኅንነት ማለት ነው።",
+        en: "Health (ጤና) is defined as complete physical, mental, and social well-being."
+      },
+      {
+        id: 42, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "12. ከሚከተሉት ውስጥ ጤናማ ያልሆነ ምግብ የቱ ነው?",
+        options: ["የፈላ ወተት", "የሻገተ እንጀራ", "ንፁህ ፍራፍሬ", "የበሰለ ሥጋ"],
+        answer: 1,
+        am: "የሻገተ እንጀራ በዓይን በማይታዩ ጎጂ ተህዋስያን የተበከለና ያልተለመደ መልክና ጠረን ያለው በመሆኑ ጤናማ ያልሆነ ምግብ ነው።",
+        en: "Moldy injera (የሻገተ እንጀራ) is contaminated by harmful microorganisms and has an altered appearance and odor, making it unhealthy."
+      },
+      {
+        id: 43, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "13. ምግብን ሳይበላሽ ረዘም ላለ ጊዜ ለማቆየት የሚረዳ ዘዴ ያልሆነው የቱ ነው?",
+        options: ["በማቀዝቀዣ ማቆየት", "ማድረቅ", "ክፍት አድርጎ ማስቀመጥ", "ጨው መነስነስ"],
+        answer: 2,
+        am: "ምግብን ክፍት አድርጎ ማስቀመጥ ዝንቦችና ጎጂ ተህዋስያን እንዲያርፉበትና እንዲበላሽ ያደርጋል። ማቀዝቀዝ፣ ማድረቅና ጨው መነስነስ ምግብን የማቆያ ዘዴዎች ናቸው።",
+        en: "Leaving food uncovered exposes it to flies and germs, causing spoilage. Refrigeration, drying, and salting are food preservation methods."
+      },
+      {
+        id: 44, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "14. የምንመገባቸው ምግቦች በስንት ዋና ዋና ምድቦች ይከፈላሉ?",
+        options: ["በሁለት", "በሦስት", "በአራት", "በአምስት"],
+        answer: 2,
+        am: "የምንመገባቸው ምግቦች በአራት ዋና ዋና ምድቦች ይከፈላሉ፤ እነሱም፦ 1. አትክልትና ፍራፍሬዎች፣ 2. እህልና ጥራጥሬዎች፣ 3. ሥጋ፣ 4. ወተትና የወተት ውጤቶች ናቸው።",
+        en: "Foods are classified into four basic groups: 1. Fruits & Vegetables, 2. Grains & Cereals, 3. Meat, and 4. Milk & Dairy Products."
+      },
+      {
+        id: 45, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "15. ሰውነትን ለመገንባትና የተጎዱ አካላትን ለመጠገን የሚጠቅም የምግብ ምድብ የቱ ነው?",
+        options: ["ሥጋ", "አትክልት", "ፍራፍሬ", "ውሃ"],
+        answer: 0,
+        am: "ሥጋ እና የሥጋ ምግቦች ሰውነታችንን ለመገንባትና የተጎዱ የሰውነት አካሎቻችንን ለመጠገን ይጠቅማሉ።",
+        en: "Meat (ሥጋ) helps build the body and repair damaged tissues and cells."
+      },
+      {
+        id: 46, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "16. ከሚከተሉት ውስጥ በእህልና ጥራጥሬ ምድብ የሚካተተው የቱ ነው?",
+        options: ["ጎመንና ሙዝ", "ጤፍና ባቄላ", "እርጎና አይብ", "ዓሣና ዶሮ"],
+        answer: 1,
+        am: "ጤፍ፣ ስንዴ፣ በቆሎ፣ ገብስ፣ ባቄላና አተር በእህልና ጥራጥሬ ምድብ ውስጥ ይካተታሉ።",
+        en: "Teff and fava beans (ጤፍና ባቄላ) belong to the grains and cereals/pulses food group."
+      },
+      {
+        id: 47, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "17. የምግብ ብክለትን ለመከላከል የሚያስችል የንፅሕና አጠባበቅ መንገድ የቱ ነው?",
+        options: ["እጅን በሳሙና መታጠብ", "ምግብን መክደን", "ንፁህ ውሃ መጠቀም", "ሁሉም መልስ ናቸው"],
+        answer: 3,
+        am: "እጅን በሳሙና መታጠብ፣ ምግብን በአግባቡ መክደንና ንፁህ ውሃ መጠቀም ሁሉም የምግብ ብክለትን የምንከላከልባቸው የንፅሕና መንገዶች ናቸው።",
+        en: "Washing hands with soap, covering food, and using clean water are all essential hygiene practices to prevent food contamination."
+      },
+      {
+        id: 48, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "18. ልጆች በተበከለ አፈር ሲጫወቱ በጥፍራቸው አማካኝነት ወደ አንጀት በመግባት የሚያጠቃ በሽታ የቱ ነው?",
+        options: ["ወስፋት", "ጉንፋን", "የዓይን ሕመም", "የጥርስ ሕመም"],
+        answer: 0,
+        am: "ልጆች በተበከለ አፈር ሲጫወቱ የወስፋት ትል እንቁላሎች በጥፍራቸው ውስጥ ስለሚጣበቁ እጃቸውን ካልታጠቡ ወደ አንጀታቸው በመግባት የወስፋት በሽታ ያስከትላሉ።",
+        en: "Ascariasis/intestinal worms (ወስፋት) commonly affect children when parasite eggs from contaminated soil stick under fingernails and enter the digestive tract."
+      },
+      {
+        id: 49, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "19. የግል ንፅሕናን አለመጠበቅ የሚያስከትለው ጉዳት የቱ ነው?",
+        options: ["መጥፎ ጠረን", "ለበሽታ መጋለጥ", "ተባዮች መፈጠር", "ሁሉም መልስ ናቸው"],
+        answer: 3,
+        am: "የግል ንፅሕናን አለመጠበቅ ሰውነት መጥፎ ጠረን እንዲኖረው ያደርጋል፣ ለተለያዩ በሽታዎች ያጋልጣል እንዲሁም በፀጉርና በልብስ ላይ ተባዮች እንዲፈጠሩ ያደርጋል።",
+        en: "Poor personal hygiene causes bad body odor, increases vulnerability to diseases, and attracts parasites in hair and clothing—so all are correct."
+      },
+      {
+        id: 50, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "20. ቦታ የሚይዝና መጠነ ቁስ ያለው ማንኛውም ነገር ምን ይባላል?",
+        options: ["ብርሃን", "ቁስ አካል", "ሙቀት", "ጉልበት"],
+        answer: 1,
+        am: "ቁስ አካል (Matter) ማለት ማንኛውም ቦታ የሚይዝና መጠነ ቁስ (ክብደት) ያለው ነገር ሲሆን በጠጣር፣ በፈሳሽና በጋዝ ሁነቶች ይገኛል።",
+        en: "Matter (ቁስ አካል) is anything that occupies space and has mass, existing in solid, liquid, and gas states."
+      },
+      {
+        id: 51, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "21. ውስን የሆነ ቅርፅና ውስን የሆነ ይዘት ያለው የቁስ አካል ሁነት የቱ ነው?",
+        options: ["ጠጣር", "ፈሳሽ", "ጋዝ", "እንፋሎት"],
+        answer: 0,
+        am: "ጠጣር (Solid) የቅንጣጢቶቹ አቀማመጥ በጣም የተጠጋጋ ስለሆነ ውስን (የማይለወጥ) ቅርፅና ውስን ይዘት አለው።",
+        en: "A Solid (ጠጣር) has tightly packed particles, giving it both a definite shape and a definite volume."
+      },
+      {
+        id: 52, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "22. ውስን ይዘት ያለው ነገር ግን ውስን ቅርፅ የሌለው የቁስ አካል ሁነት የቱ ነው?",
+        options: ["ጠጣር", "ፈሳሽ", "ጋዝ", "በረዶ"],
+        answer: 1,
+        am: "ፈሳሽ (Liquid) ውስን የሆነ ይዘት አለው፤ ነገር ግን ውስን ቅርፅ ስለሌለው የተጨመረበትን ዕቃ ቅርፅ ይይዛል።",
+        en: "A Liquid (ፈሳሽ) has a definite volume but no definite shape—it takes the shape of whatever container it is poured into."
+      },
+      {
+        id: 53, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "23. ከሚከተሉት ውስጥ የፈሳሽ ምሳሌ የሆነው የቱ ነው?",
+        options: ["ድንጋይ", "ዘይት", "አየር", "ጠመኔ"],
+        answer: 1,
+        am: "ዘይት፣ ውሃ እና ወተት የፈሳሽ ምሳሌዎች ናቸው። ድንጋይና ጠመኔ ጠጣር ሲሆኑ አየር ደግሞ ጋዝ ነው።",
+        en: "Oil (ዘይት), water, and milk are liquids. Stone and chalk are solids, while air is a gas."
+      },
+      {
+        id: 54, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "24. በሙቀት ልዩነት ምክንያት ቁስ አካላት ከአንዱ ሁነት ወደ ሌላ ሲቀየሩ የሚታየው ለውጥ ምን ይባላል?",
+        options: ["አካላዊ ለውጥ", "የቦታ ለውጥ", "የቀለም ለውጥ", "የብርሃን ለውጥ"],
+        answer: 0,
+        am: "ቁስ አካላት በሙቀት ልዩነት ከጠጣር ወደ ፈሳሽ ወይም ወደ ጋዝ ሲቀየሩ የቁስ አካሉ ምንነት ስለማይለወጥ «አካላዊ ለውጥ (Physical Change)» ይባላል።",
+        en: "Changes of state caused by temperature (melting, freezing, evaporation) do not create a new substance and are called physical changes (አካላዊ ለውጥ)."
+      },
+      {
+        id: 55, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "25. ከሚከተሉት ውስጥ የጋዝ ምሳሌ የሆነው የቱ ነው?",
+        options: ["ወተት", "ብረት", "የውሃ ትነት", "እንጀራ"],
+        answer: 2,
+        am: "የውሃ ትነት (እንፋሎት) እና አየር የጋዝ ቁስ አካል ምሳሌዎች ናቸው።",
+        en: "Water vapor/steam (የውሃ ትነት) and air are examples of matter in the gas state."
+      },
+      {
+        id: 56, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "26. የብርሃን ምንጮች በስንት ዋና ዋና ክፍሎች ይከፈላሉ?",
+        options: ["በሁለት", "በሦስት", "በአራት", "በአምስት"],
+        answer: 0,
+        am: "የብርሃን ምንጮች በሁለት ዋና ዋና ክፍሎች ይከፈላሉ፤ እነሱም፦ የተፈጥሮ የብርሃን ምንጮች እና ሰው ሠራሽ የብርሃን ምንጮች ናቸው።",
+        en: "Light sources are divided into two main categories: natural light sources and artificial (man-made) light sources."
+      },
+      {
+        id: 57, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "27. ከሚከተሉት ውስጥ ሰው ሠራሽ የብርሃን ምንጭ የሆነው የቱ ነው?",
+        options: ["ፀሐይ", "ጨረቃ", "ኩራዝ", "ክዋክብት"],
+        answer: 2,
+        am: "ኩራዝ፣ ሻማ፣ አምፑልና ባትሪ በሰው ልጆች የተሠሩ ሰው ሠራሽ የብርሃን ምንጮች ናቸው። ፀሐይ፣ ጨረቃና ክዋክብት የተፈጥሮ ናቸው።",
+        en: "A kerosene lamp (ኩራዝ), candle, and light bulb are artificial light sources, whereas the Sun, Moon, and stars are natural."
+      },
+      {
+        id: 58, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "28. የፀሐይ ብርሃን ጥቅም ያልሆነው የቱ ነው?",
+        options: ["ለዕፅዋት ዕድገት", "ልብስ ለማድረቅ", "ነገሮችን ለማየት", "ምግብ ለመበከል"],
+        answer: 3,
+        am: "የፀሐይ ብርሃን ለዕፅዋት ዕድገት፣ ልብስና ሰብል ለማድረቅ፣ ነገሮችን ለማየትና ለኤሌክትሪክ ኃይል ይጠቅማል እንጂ ምግብን አይበክልም።",
+        en: "Sunlight is useful for plant growth, drying clothes, and seeing objects—it does not contaminate food."
+      },
+      {
+        id: 59, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "29. ለታመሙ ሰዎች ማድረግ የሚገባን ተገቢ ተግባር የቱ ነው?",
+        options: ["ርህራሄና እንክብካቤ", "መራቅና ማግለል", "መሳቅና መቀለድ", "ቸል ማለት"],
+        answer: 0,
+        am: "የታመሙ ሰዎችን መጠየቅ፣ ርህራሄና ተገቢ እንክብካቤ ማድረግ መልካምና ሰብዓዊ ተግባር ነው።",
+        en: "Showing compassion and caring for sick people (ርህራሄና እንክብካቤ) is the proper and humane action."
+      },
+      {
+        id: 60, unit: 2, unitTitle: "ምዕራፍ ሁለት፡ ሳይንስን መገንዘብ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "30. ከሚከተሉት ውስጥ ወተትና የወተት ውጤቶች ምድብ የሆነው የቱ ነው?",
+        options: ["ማንጎ", "አይብ", "በቆሎ", "ሥጋ"],
+        answer: 1,
+        am: "አይብ፣ እርጎ እና ቅቤ ከወተት የሚዘጋጁ በመሆናቸው በወተትና የወተት ውጤቶች ምድብ ውስጥ ይመደባሉ።",
+        en: "Cheese (አይብ), yogurt, and butter belong to the milk and dairy products food group."
+      },
+
+      // ==================== UNIT 3 (30 QUESTIONS) ====================
+      // Part 1: True / False (61-65 -> Q1-5 of Unit 3)
+      {
+        id: 61, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "1. የአየር ንብረት በአንድ አካባቢ ረዘም ላለ ጊዜ የሚታይ አማካይ የአየር ሁኔታ ነው።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 0,
+        am: "እውነት ነው! የአየር ሁኔታ በየቀኑ የሚለዋወጥ ሲሆን የአየር ንብረት (Climate) ግን በአንድ አካባቢ ለረጅም ጊዜ የሚታይ አማካይ የአየር ሁኔታ ውጤት ነው።",
+        en: "True! While weather changes daily, climate (የአየር ንብረት) is the average weather condition observed over a long period of time in a given area."
+      },
+      {
+        id: 62, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "2. ሐውልቶች፣ ድልድዮችና መንገዶች የተፈጥሮ ሀብቶች ምሳሌዎች ናቸው።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 1,
+        am: "ሐሰት ነው! ሐውልቶች፣ ድልድዮች፣ መንገዶችና ቤተ-መንግሥት የሰው ልጅ በዕውቀቱና በጥበቡ የሠራቸው «ሰው ሠራሽ ሀብቶች» ናቸው እንጂ የተፈጥሮ ሀብቶች አይደሉም።",
+        en: "False! Monuments, bridges, and roads are man-made resources (ሰው ሠራሽ ሀብቶች) built by humans, not natural resources."
+      },
+      {
+        id: 63, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "3. የተፈጥሮ ሀብት መመናመን ማለት ሀብቶች በመጠንና በዓይነት እየቀነሱ መሄዳቸውን ያሳያል።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 0,
+        am: "እውነት ነው! የተፈጥሮ ሀብት መመናመን (Depletion) ማለት እንደ ደን፣ አፈር፣ ውሃና የዱር እንስሳት ያሉ የተፈጥሮ ሀብቶች በመጠንና በዓይነት እየቀነሱና እየተጎዱ መሄድ ነው።",
+        en: "True! Natural resource depletion refers to the gradual reduction in quantity and quality/variety of natural resources."
+      },
+      {
+        id: 64, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "4. እርከን መሥራትና አግድም ማረስ ሀገር በቀል የአፈር አጠባበቅ ዘዴዎች ናቸው።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 0,
+        am: "እውነት ነው! እርከን መሥራት፣ አግድም ማረስ፣ የእንስሳት ፅዳጅን መጠቀምና አዝዕርትን አፈራርቆ መዝራት ሀገር በቀል የአፈር ጥበቃና እንክብካቤ ዘዴዎች ናቸው።",
+        en: "True! Terracing (እርከን መሥራት) and contour plowing (አግድም ማረስ) are traditional indigenous soil conservation methods."
+      },
+      {
+        id: 65, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "TF", typeLabel: "ክፍል አንድ፡ እውነት ወይም ሐሰት (True / False)",
+        question: "5. ቆሻሻን በየቦታው መጣልና በውሃ መፍሰሻ ቦይ ውስጥ መድፋት ጎርፍ እንዲከሰት ያደርጋል።",
+        options: ["እውነት (True)", "ሐሰት (False)"],
+        answer: 0,
+        am: "እውነት ነው! የውሃ መፍሰሻ ቦዮች በቆሻሻ ሲደፈኑ ዝናብ በሚዘንብበት ጊዜ ውሃው መፍሰሻ ስለሚያጣ ጎርፍ ይከሰታል።",
+        en: "True! Dumping waste into drainage channels blocks rainwater flow and causes urban flooding."
+      },
+      // Part 2: Matching (66-70 -> Q6-10 of Unit 3)
+      {
+        id: 66, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "6. ደረቃማና ፀሐያማ (ሞቃታማ) የአየር ሁኔታ ያለው ወቅት",
+        options: ["ሀ. ክረምት", "ለ. በጋ", "ሐ. የእንስሳት ፅዳጅ (ፍግ)", "መ. መኸር", "ሠ. በልግ"],
+        answer: 1,
+        am: "ትክክለኛው መልስ «ለ. በጋ» ነው። በጋ ደረቃማና ፀሐያማ (ሞቃታማ) የአየር ሁኔታ የሚታይበት ወቅት ነው።",
+        en: "The correct match is 'ለ. በጋ (Bega / Dry Season)', which is characterized by dry, sunny, and warm weather."
+      },
+      {
+        id: 67, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "7. ዝናባማ፣ ደመናማና ቀዝቃዛ የአየር ሁኔታ ያለው ወቅት",
+        options: ["ሀ. ክረምት", "ለ. በጋ", "ሐ. የእንስሳት ፅዳጅ (ፍግ)", "መ. መኸር", "ሠ. በልግ"],
+        answer: 0,
+        am: "ትክክለኛው መልስ «ሀ. ክረምት» ነው። ክረምት ከፍተኛ ዝናብ፣ ደመና እና ቅዝቃዜ የሚታይበት ወቅት ነው።",
+        en: "The correct match is 'ሀ. ክረምት (Kiremt / Main Rainy Season)', characterized by rainy, cloudy, and cold weather."
+      },
+      {
+        id: 68, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "8. ከፊል ዝናባማና ከፊል ደመናማ የአየር ሁኔታ ያለው ወቅት",
+        options: ["ሀ. ክረምት", "ለ. በጋ", "ሐ. የእንስሳት ፅዳጅ (ፍግ)", "መ. መኸር", "ሠ. በልግ"],
+        answer: 4,
+        am: "ትክክለኛው መልስ «ሠ. በልግ» ነው። በልግ ከፊል ዝናባማና ከፊል ደመናማ የአየር ሁኔታ ያለው ወቅት ነው።",
+        en: "The correct match is 'ሠ. በልግ (Belg / Spring)', which features partly rainy and partly cloudy weather."
+      },
+      {
+        id: 69, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "9. ቀዝቃዛማና ንፋሳማ የአየር ሁኔታ ያለው ወቅት",
+        options: ["ሀ. ክረምት", "ለ. በጋ", "ሐ. የእንስሳት ፅዳጅ (ፍግ)", "መ. መኸር", "ሠ. በልግ"],
+        answer: 3,
+        am: "ትክክለኛው መልስ «መ. መኸር» ነው። መኸር (ፀደይ) ቀዝቃዛማና ንፋሳማ የአየር ሁኔታ የሚታይበት የመከር ወቅት ነው።",
+        en: "The correct match is 'መ. መኸር (Meher / Harvest Season)', which has cool and windy weather."
+      },
+      {
+        id: 70, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MATCH", typeLabel: "ክፍል ሁለት፡ አዛምድ (Matching)",
+        question: "10. የአፈርን ለምነት ለመጨመር የሚጠቅም ሀገር በቀል ዘዴ",
+        options: ["ሀ. ክረምት", "ለ. በጋ", "ሐ. የእንስሳት ፅዳጅ (ፍግ)", "መ. መኸር", "ሠ. በልግ"],
+        answer: 2,
+        am: "ትክክለኛው መልስ «ሐ. የእንስሳት ፅዳጅ (ፍግ)» ነው። ፍግን በተፈጥሮ ማዳበሪያነት መጠቀም የአፈርን ለምነት ለመጨመር የሚረዳ ሀገር በቀል ዘዴ ነው።",
+        en: "The correct match is 'ሐ. የእንስሳት ፅዳጅ (Animal Manure)', an indigenous method used to enrich soil fertility."
+      },
+      // Part 3: Multiple Choice (71-90 -> Q11-30 of Unit 3)
+      {
+        id: 71, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "11. በአንድ አካባቢ ከጊዜና ከቦታ አንጻር በየጊዜው የሚለዋወጥ የአየር ባሕርይ ምን ይባላል?",
+        options: ["የአየር ንብረት", "የአየር ሁኔታ", "የደን ሽፋን", "የመሬት ከፍታ"],
+        answer: 1,
+        am: "የአየር ሁኔታ (Weather) በአንድ አካባቢ ከቀን ወደ ቀን ወይም ከሰዓት ወደ ሰዓት የሚለዋወጥ ዕለታዊ የአየር ባሕርይ ነው።",
+        en: "Weather (የአየር ሁኔታ) is the day-to-day changing atmospheric condition in a given place."
+      },
+      {
+        id: 72, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "12. ከሚከተሉት ውስጥ የአየር ንብረት ተቆጣጣሪ ያልሆነው የቱ ነው?",
+        options: ["ሙቀትና ቅዝቃዜ", "የዝናብ ስርጭት", "ንፋስ", "ሰው ሠራሽ ሐውልት"],
+        answer: 3,
+        am: "ሙቀትና ቅዝቃዜ፣ የዝናብ ስርጭት፣ ንፋስ፣ እርጥበትና የአየር ግፊት የአየር ንብረት ተቆጣጣሪዎች ሲሆኑ ሰው ሠራሽ ሐውልት ግን ግንኙነት የለውም።",
+        en: "Temperature, rainfall distribution, and wind control climate, whereas a man-made monument has no effect on climate."
+      },
+      {
+        id: 73, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "13. በተፈጥሮ አካባቢ የሚገኝና ለሰው ልጅ ጥቅም የሚሰጥ ነገር ምን ይባላል?",
+        options: ["ሰው ሠራሽ ሀብት", "የተፈጥሮ ሀብት", "ተረፈ ምርት", "ቆሻሻ"],
+        answer: 1,
+        am: "የተፈጥሮ ሀብት (Natural Resource) ማለት በተፈጥሮ የሚገኝና ለሰው ልጅ ሕልውናና ጥቅም የሚውል እንደ አፈር፣ ውሃ፣ አየር፣ ዕፅዋትና እንስሳት ያለ ሀብት ነው።",
+        en: "A Natural Resource (የተፈጥሮ ሀብት) is anything found in nature that is useful to human life, such as soil, water, air, plants, and animals."
+      },
+      {
+        id: 74, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "14. ከሚከተሉት ውስጥ ሰው ሠራሽ ሀብት የሆነው የቱ ነው?",
+        options: ["አፈር", "ውሃ", "ቤተ-መንግሥት", "አየር"],
+        answer: 2,
+        am: "ቤተ-መንግሥት፣ ድልድዮች፣ መንገዶችና ሐውልቶች በሰው ልጆች የተገነቡ ሰው ሠራሽ ሀብቶች ናቸው።",
+        en: "A palace (ቤተ-መንግሥት) is a man-made resource built by humans, whereas soil, water, and air are natural resources."
+      },
+      {
+        id: 75, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "15. የአፈር ጥቅም የሆነው የቱ ነው?",
+        options: ["ለእርሻ ሥራ", "ለሸክላ ሥራ", "ለግንባታ ሥራ", "ሁሉም መልስ ናቸው"],
+        answer: 3,
+        am: "አፈር ለዕፅዋት ዕድገትና ለእርሻ ሥራ፣ ለሸክላ ዕቃዎች መሥሪያ እንዲሁም ለቤትና ለሕንፃ ግንባታ ይጠቅማል።",
+        en: "Soil is essential for agriculture/farming, pottery making, and construction—so all options are correct."
+      },
+      {
+        id: 76, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "16. አፈር በጎርፍ እንዳይሸረሸር በሥራቸው ደግፈው የሚይዙት የተፈጥሮ ሀብቶች የትኞቹ ናቸው?",
+        options: ["ዕፅዋት", "ማዕድናት", "የዱር እንስሳት", "አየር"],
+        answer: 0,
+        am: "ዕፅዋት (ዛፎችና ሳሮች) አፈር በዝናብና በጎርፍ እንዳይሸረሸር በሥራቸው አጥብቀው ይይዛሉ።",
+        en: "Plants (ዕፅዋት) anchor the soil with their roots and prevent erosion caused by heavy rain and floods."
+      },
+      {
+        id: 77, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "17. የዱር እንስሳት ለሀገር የሚያስገኙት ዋና ጥቅም ምንድን ነው?",
+        options: ["ለመጓጓዣነት", "ጎብኚዎችን በመሳብ ገቢ ማስገኘት", "ለእርሻ ሥራ", "ለቤት ግንባታ"],
+        answer: 1,
+        am: "የዱር እንስሳት የሀገር ውስጥና የውጭ ሀገር ቱሪስቶችን (ጎብኚዎችን) በመሳብ ለሀገር ከፍተኛ የገቢ ምንጭ ይሆናሉ።",
+        en: "Wildlife attracts domestic and international tourists, generating important income for the country."
+      },
+      {
+        id: 78, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "18. ለመተንፈስ፣ የመኪና ጎማንና ኳስን ለመሙላት የሚያገለግል የተፈጥሮ ሀብት የቱ ነው?",
+        options: ["ውሃ", "አየር", "አፈር", "ዕፅዋት"],
+        answer: 1,
+        am: "አየር ሕይወት ላላቸው ነገሮች ሁሉ ለመተንፈስ እንዲሁም የመኪና ጎማ፣ ኳስና ፊኛ ለመሙላት ያገለግላል።",
+        en: "Air (አየር) is vital for breathing and is used to inflate car tires, balls, and balloons."
+      },
+      {
+        id: 79, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "19. የተፈጥሮ ሀብት መመናመን መንስኤ ያልሆነው የቱ ነው?",
+        options: ["ደን መጨፍጨፍ", "ሕገ-ወጥ አደን", "ዛፍ መትከል", "ከልክ በላይ ማስጋጥ"],
+        answer: 2,
+        am: "ዛፍ መትከል የተፈጥሮ ሀብትን የመጠበቅና የመንከባከብ ዘዴ እንጂ የመመናመን መንስኤ አይደለም።",
+        en: "Planting trees (ዛፍ መትከል) conserves and restores natural resources; it is not a cause of depletion."
+      },
+      {
+        id: 80, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "20. የተፈጥሮ ሀብቶች መመናመን የሚያስከትለው ውጤት የቱ ነው?",
+        options: ["ድርቅና ረሃብ", "ጎርፍ", "የሙቀት መጨመር", "ሁሉም መልስ ናቸው"],
+        answer: 3,
+        am: "የተፈጥሮ ሀብቶች መመናመን የአየር መበከል፣ ጎርፍ፣ የሙቀት መጨመር፣ የበሽታ መስፋፋት፣ ድርቅና ረሃብ ያስከትላል።",
+        en: "Depletion of natural resources leads to drought, famine, flooding, global warming, and disease spread—so all are correct."
+      },
+      {
+        id: 81, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "21. የአፈር ለምነት እንዲጨምር ሰብሎችን እየቀያየሩ የመዝራት ዘዴ ምን ይባላል?",
+        options: ["አግድም ማረስ", "አዝዕርትን አፈራርቆ መዝራት", "እርከን መሥራት", "ደን መጨፍጨፍ"],
+        answer: 1,
+        am: "አዝዕርትን አፈራርቆ መዝራት (Crop Rotation) በአንድ ማሳ ላይ የተለያዩ ሰብሎችን በየወቅቱ እየቀያየሩ በመዝራት የአፈርን ለምነት የሚጨምር ዘዴ ነው።",
+        en: "Crop rotation (አዝዕርትን አፈራርቆ መዝራት) involves alternating different crops on the same land to restore and increase soil fertility."
+      },
+      {
+        id: 82, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "22. የዕፅዋት ውድመትን ለመከላከል መደረግ ያለበት ተግባር የቱ ነው?",
+        options: ["ችግኝ መትከል", "ዛፍ ያለምክንያት አለመቁረጥ", "እሳትን መከላከል", "ሁሉም መልስ ናቸው"],
+        answer: 3,
+        am: "ችግኝ መትከል፣ ዛፎችን ያለበቂ ምክንያት አለመቁረጥና የደን እሳትን መከላከል ሁሉም የዕፅዋት ጥበቃ ዘዴዎች ናቸው።",
+        en: "Planting seedlings, avoiding unnecessary tree cutting, and preventing wildfires are all vital ways to protect vegetation."
+      },
+      {
+        id: 83, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "23. ምርቶች የመጀመሪያ አገልግሎታቸውን ከጨረሱ በኋላ የሚገኝ ተረፈ ምርት ምን ይባላል?",
+        options: ["ቆሻሻ", "ማዕድን", "የተፈጥሮ ሀብት", "መድኃኒት"],
+        answer: 0,
+        am: "ቆሻሻ (Waste) ማለት ምርቶች የመጀመሪያ አገልግሎታቸውን ከጨረሱ በኋላ የሚገኝ ተረፈ ምርት ነው፤ በአግባቡ ከተያዘ ግን መልሶ ጥቅም ላይ ሊውል ይችላል።",
+        en: "Waste (ቆሻሻ) is the leftover material produced after products have completed their initial use."
+      },
+      {
+        id: 84, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "24. ብክለትን ለመቀነስ የሚያግዝ ተገቢ የቆሻሻ አወጋገድ ዘዴ የቱ ነው?",
+        options: ["ቆሻሻን ማቃጠል", "መልሶና ደጋግሞ መጠቀም", "ቆሻሻን ወንዝ ውስጥ መጣል", "በየቦታው መጣል"],
+        answer: 1,
+        am: "የተጠቀምንባቸውን ዕቃዎች መልሶና ደጋግሞ መጠቀም (Reuse & Recycle) የቆሻሻ መጠንንና የአካባቢ ብክለትን ለመቀነስ የሚረዳ ተገቢ ዘዴ ነው።",
+        en: "Reusing and recycling used items (መልሶና ደጋግሞ መጠቀም) is an effective method to reduce pollution."
+      },
+      {
+        id: 85, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "25. ፋብሪካዎች የሚለቋቸውን ጭሶችና ፍሳሾች አካባቢን እንዳይበክሉ ምን መጠቀም አለባቸው?",
+        options: ["ማጣሪያ", "የማገዶ እንጨት", "ፕላስቲክ", "ጎርፍ"],
+        answer: 0,
+        am: "ፋብሪካዎች የሚለቋቸውን ጭሶችና ፈሳሽ ተረፈ ምርቶች አካባቢን ከመበከላቸው በፊት ዘመናዊ ማጣሪያ (Filter) መጠቀም አለባቸው።",
+        en: "Factories must use filters/treatment systems (ማጣሪያ) before releasing smoke and liquid waste into the environment."
+      },
+      {
+        id: 86, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "26. ከሚከተሉት ውስጥ መልሶና ደጋግሞ መጠቀም የሚቻል ዕቃ የቱ ነው?",
+        options: ["የመጠጥ ጠርሙስ", "የፕላስቲክ ዕቃዎች", "ወረቀትና ብረታብረት", "ሁሉም መልስ ናቸው"],
+        answer: 3,
+        am: "የመጠጥ ጠርሙሶችን፣ የፕላስቲክ ዕቃዎችን፣ ወረቀቶችንና ብረታብረቶችን መልሶና ደጋግሞ መጠቀም ይቻላል።",
+        en: "Beverage bottles, plastic containers, paper, and scrap metals can all be reused and recycled."
+      },
+      {
+        id: 87, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "27. ተገቢ ባልሆነ የቆሻሻ አወጋገድ ምክንያት የሚከሰት በሽታ የቱ ነው?",
+        options: ["የአንጀት ተስቦ", "ተቅማጥ", "ወስፋት", "ሁሉም መልስ ናቸው"],
+        answer: 3,
+        am: "ቆሻሻ በአግባቡ ካልተወገደ ውሃ፣ አየርና ምግብ ስለሚበከሉ የአንጀት ተስቦ፣ ተቅማጥ፣ ኮሌራና ወስፋት በቀላሉ ይስፋፋሉ።",
+        en: "Improper waste disposal contaminates water, air, and food, spreading typhoid, diarrhea, and intestinal worms—so all are correct."
+      },
+      {
+        id: 88, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "28. ንፅሕናው የተጠበቀ አካባቢ የሚሰጠው ጠቀሜታ የቱ ነው?",
+        options: ["ንፁህ አየር ለማግኘት", "በሽታን ለመከላከል", "ጎብኚዎችን ለመሳብ", "ሁሉም መልስ ናቸው"],
+        answer: 3,
+        am: "ንፅሕናው የተጠበቀ አካባቢ ንፁህ አየር እንድናገኝ፣ ከበሽታ እንድንጠበቅ፣ ደስተኛ ሆነን እንድንኖርና ጎብኚዎችን ለመሳብ ይጠቅማል።",
+        en: "A clean environment provides fresh air, prevents disease, promotes happiness, and attracts visitors—so all are correct."
+      },
+      {
+        id: 89, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "29. በአካባቢያችን የሚገኙ ሕይወት ያላቸው ነገሮች እነማን ናቸው?",
+        options: ["አፈርና ውሃ", "ዕፅዋትና እንስሳት", "አየርና ማዕድናት", "ድንጋይና ብረት"],
+        answer: 1,
+        am: "በተፈጥሮ አካባቢያችን የሚገኙ ሕይወት ያላቸው ነገሮች «ዕፅዋትና እንስሳት» ሲሆኑ አፈር፣ ውሃ፣ አየርና ማዕድናት ደግሞ ሕይወት የሌላቸው ናቸው።",
+        en: "Living things in our natural environment are plants and animals (ዕፅዋትና እንስሳት), while soil, water, air, and minerals are non-living."
+      },
+      {
+        id: 90, unit: 3, unitTitle: "ምዕራፍ ሦስት፡ ተፈጥሮአዊ አካባቢ",
+        type: "MC", typeLabel: "ክፍል ሦስት፡ ምርጫ (Multiple Choice)",
+        question: "30. የተፈጥሮ ሀብቶችን መንከባከብ ለቀጣይ ትውልድ የሚሰጠው ጥቅም ምንድን ነው?",
+        options: ["መሠረታዊ ፍላጎቱን እንዲያሟላ", "ምቹ አካባቢ እንዲያገኝ", "ደስተኛ ሆኖ እንዲኖር", "ሁሉም መልስ ናቸው"],
+        answer: 3,
+        am: "የተፈጥሮ ሀብቶችን መንከባከብ መጪው ትውልድ ምግብ፣ መጠለያና ልብስ እንዲያገኝ፣ ምቹና ፅዱ አካባቢ እንዲኖረውና ደስተኛ ሆኖ እንዲኖር ያስችለዋል።",
+        en: "Conserving natural resources ensures future generations can meet their basic needs, live in a healthy environment, and thrive—so all are correct."
+      }
+    ];
+
+    // =========================================================================
+    // STATE MANAGEMENT
+    // =========================================================================
+    let activeQuestions = [];
+    let currentIndex = 0;
+    let userAnswers = {}; // key: question.id, value: selectedOptionIndex (irreversible)
+    let studentInfo = { name: "", id: "", scope: "ALL" };
+    let isReviewMode = false;
+
+    const STORAGE_KEY = "g3_env_science_teacher_results_v1";
+
+    // Toast Helpers
+    let toastTimer = null;
+    function showToast(msg) {
+      const banner = document.getElementById("toastBanner");
+      document.getElementById("toastMessage").textContent = msg;
+      banner.classList.remove("hidden");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(hideToast, 4000);
+    }
+    function hideToast() {
+      document.getElementById("toastBanner").classList.add("hidden");
+    }
+
+    // Start Quiz Handler
+    function startQuiz(e) {
+      e.preventDefault();
+      const nameVal = document.getElementById("studentName").value.trim();
+      const idVal = document.getElementById("studentId").value.trim();
+      const scopeVal = document.getElementById("unitFilter").value;
+
+      if (!nameVal || !idVal) {
+        showToast("እባክዎ ሙሉ ስምዎን እና የተማሪ መለያ ቁጥርዎን ያስገቡ! (Please enter your Full Name and ID.)");
+        return;
+      }
+
+      studentInfo = { name: nameVal, id: idVal, scope: scopeVal };
+      if (scopeVal === "ALL") {
+        activeQuestions = [...ALL_QUESTIONS];
+      } else {
+        const uNum = parseInt(scopeVal, 10);
+        activeQuestions = ALL_QUESTIONS.filter(q => q.unit === uNum);
+      }
+
+      currentIndex = 0;
+      userAnswers = {};
+      isReviewMode = false;
+
+      // Update Header Info
+      document.getElementById("displayStudentName").textContent = studentInfo.name;
+      document.getElementById("displayStudentId").textContent = studentInfo.id;
+      const initials = nameVal.split(" ").map(p => p[0]).join("").toUpperCase().slice(0, 2) || "ST";
+      document.getElementById("studentAvatar").textContent = initials;
+      document.getElementById("liveTotal").textContent = activeQuestions.length;
+
+      document.getElementById("startScreen").classList.add("hidden");
+      document.getElementById("resultScreen").classList.add("hidden");
+      document.getElementById("quizScreen").classList.remove("hidden");
+
+      buildQuestionPalette();
+      updateLiveStats();
+      renderQuestion();
+    }
+
+    // Build Question Navigator Palette
+    function buildQuestionPalette() {
+      const palette = document.getElementById("questionPalette");
+      palette.innerHTML = "";
+      activeQuestions.forEach((q, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.id = `pal-btn-${idx}`;
+        btn.textContent = idx + 1;
+        btn.onclick = () => {
+          currentIndex = idx;
+          renderQuestion();
+        };
+        btn.className = "h-8 rounded-lg text-xs font-bold border transition flex items-center justify-center cursor-pointer bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200";
+        palette.appendChild(btn);
+      });
+    }
+
+    function updatePaletteStyles() {
+      activeQuestions.forEach((q, idx) => {
+        const btn = document.getElementById(`pal-btn-${idx}`);
+        if (!btn) return;
+        const ans = userAnswers[q.id];
+        let base = "h-8 rounded-lg text-xs font-bold border transition flex items-center justify-center cursor-pointer ";
+        if (ans === undefined) {
+          base += "bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200 ";
+        } else if (ans === q.answer) {
+          base += "bg-emerald-500 text-white border-emerald-600 ";
+        } else {
+          base += "bg-rose-500 text-white border-rose-600 ";
+        }
+        if (idx === currentIndex) {
+          base += "ring-2 ring-blue-600 ring-offset-1 scale-105 ";
+        }
+        btn.className = base;
+      });
+    }
+
+    function updateLiveStats() {
+      let correct = 0;
+      let wrong = 0;
+      activeQuestions.forEach(q => {
+        if (userAnswers[q.id] !== undefined) {
+          if (userAnswers[q.id] === q.answer) correct++;
+          else wrong++;
+        }
+      });
+      document.getElementById("liveCorrect").textContent = correct;
+      document.getElementById("liveWrong").textContent = wrong;
+      document.getElementById("liveAnswered").textContent = correct + wrong;
+      updatePaletteStyles();
+    }
+
+    // Render Current Question
+    function renderQuestion() {
+      const q = activeQuestions[currentIndex];
+      const total = activeQuestions.length;
+      const selectedIdx = userAnswers[q.id];
+      const isAnswered = selectedIdx !== undefined;
+
+      // Progress & Badges
+      document.getElementById("unitBadge").textContent = q.unitTitle;
+      const pct = Math.round(((currentIndex + 1) / total) * 100);
+      document.getElementById("progressText").textContent = `ጥያቄ ${currentIndex + 1} ከ ${total} (${pct}%)`;
+      document.getElementById("progressBar").style.width = `${pct}%`;
+
+      document.getElementById("questionTypeBadge").textContent = q.typeLabel;
+      document.getElementById("questionText").textContent = q.question;
+
+      // Lock indicator
+      const lockBadge = document.getElementById("lockStatusBadge");
+      if (isAnswered) {
+        lockBadge.innerHTML = `<span class="text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-full">🔒 መልስ ተቆልፏል (Answer Locked)</span>`;
+      } else {
+        lockBadge.innerHTML = `<span class="text-slate-500">🔓 ትክክለኛውን መልስ ይምረጡ (Select an option)</span>`;
+      }
+
+      // Matching helper box
+      const matchingBox = document.getElementById("matchingHelperBox");
+      if (q.type === "MATCH") {
+        matchingBox.classList.remove("hidden");
+      } else {
+        matchingBox.classList.add("hidden");
+      }
+
+      // Render Options
+      const container = document.getElementById("optionsContainer");
+      container.innerHTML = "";
+
+      // Layout: True/False side-by-side on sm+, Matching clickable pill grid, MC responsive grid
+      if (q.type === "TF") {
+        container.className = "grid grid-cols-1 sm:grid-cols-2 gap-3.5";
+      } else if (q.type === "MATCH") {
+        container.className = "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3";
+      } else {
+        const allShort = q.options.every(o => o.length <= 22);
+        container.className = allShort
+          ? "grid grid-cols-1 sm:grid-cols-2 gap-3"
+          : "grid grid-cols-1 gap-3";
+      }
+
+      const amharicLetters = ["ሀ", "ለ", "ሐ", "መ", "ሠ"];
+
+      q.options.forEach((optText, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.disabled = isAnswered;
+
+        let cardStyle = "option-card w-full text-left p-4 rounded-2xl border-2 flex items-center gap-3 font-bold text-sm sm:text-base ";
+        let badgeStyle = "w-8 h-8 rounded-xl flex items-center justify-center text-xs font-extrabold shrink-0 ";
+
+        if (!isAnswered) {
+          cardStyle += "bg-white border-slate-200 hover:border-blue-500 hover:bg-blue-50/50 text-slate-800 cursor-pointer shadow-sm";
+          badgeStyle += "bg-slate-100 text-slate-700";
+        } else {
+          // Irreversible instant feedback styling
+          if (idx === q.answer) {
+            cardStyle += "bg-emerald-50 border-emerald-500 text-emerald-950 shadow-sm";
+            badgeStyle += "bg-emerald-600 text-white";
+          } else if (idx === selectedIdx && selectedIdx !== q.answer) {
+            cardStyle += "bg-rose-50 border-rose-500 text-rose-950";
+            badgeStyle += "bg-rose-600 text-white";
+          } else {
+            cardStyle += "bg-slate-50/70 border-slate-200 text-slate-400 opacity-75";
+            badgeStyle += "bg-slate-200 text-slate-500";
+          }
+        }
+
+        btn.className = cardStyle;
+
+        // Prefix badge (for MC and TF; Matching already has ሀ/ለ/ሐ/መ/ሠ in optText)
+        const prefixLabel = q.type === "MATCH" ? "🔗" : amharicLetters[idx];
+        const statusMark = isAnswered
+          ? (idx === q.answer
+              ? `<span class="ml-auto text-emerald-700 text-xs font-extrabold bg-emerald-100 px-2.5 py-1 rounded-full">✓ ትክክል (Correct)</span>`
+              : (idx === selectedIdx
+                  ? `<span class="ml-auto text-rose-700 text-xs font-extrabold bg-rose-100 px-2.5 py-1 rounded-full">✕ ስህተት (Wrong)</span>`
+                  : ""))
+          : "";
+
+        btn.innerHTML = `
+          <span class="${badgeStyle}">${prefixLabel}</span>
+          <span class="flex-1 leading-snug">${optText}</span>
+          ${statusMark}
+        `;
+
+        if (!isAnswered) {
+          btn.onclick = () => handleSelectOption(idx);
+        }
+
+        container.appendChild(btn);
+      });
+
+      // Feedback Panel
+      const fbPanel = document.getElementById("feedbackPanel");
+      if (isAnswered) {
+        const isCorrect = selectedIdx === q.answer;
+        fbPanel.classList.remove("hidden", "bg-emerald-50/90", "border-emerald-300", "bg-rose-50/90", "border-rose-300");
+        const fbIcon = document.getElementById("feedbackIcon");
+        const fbTitle = document.getElementById("feedbackTitle");
+        const corrDisplay = document.getElementById("correctAnswerDisplay");
+
+        if (isCorrect) {
+          fbPanel.classList.add("bg-emerald-50/90", "border-emerald-300");
+          fbIcon.className = "w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-lg font-bold shrink-0 mt-0.5";
+          fbIcon.textContent = "✓";
+          fbTitle.className = "font-extrabold text-base sm:text-lg text-emerald-900";
+          fbTitle.textContent = "በጣም ጥሩ! መልስዎ ትክክል ነው። (Excellent! Your answer is correct.)";
+          corrDisplay.innerHTML = `<span class="text-emerald-800">ትክክለኛ መልስ (Correct Answer): ${q.options[q.answer]}</span>`;
+        } else {
+          fbPanel.classList.add("bg-rose-50/90", "border-rose-300");
+          fbIcon.className = "w-9 h-9 rounded-xl bg-rose-600 text-white flex items-center justify-center text-lg font-bold shrink-0 mt-0.5";
+          fbIcon.textContent = "✕";
+          fbTitle.className = "font-extrabold text-base sm:text-lg text-rose-900";
+          fbTitle.textContent = "ይቅርታ! የመረጡት መልስ ትክክል አይደለም። (Incorrect! See the right answer below.)";
+          corrDisplay.innerHTML = `
+            <span class="text-rose-800 block">የእርስዎ ምርጫ (Your Choice): ${q.options[selectedIdx]}</span>
+            <span class="text-emerald-800 block mt-0.5">ትክክለኛው መልስ (Correct Answer): ${q.options[q.answer]}</span>
+          `;
+        }
+
+        document.getElementById("explanationAm").textContent = q.am;
+        document.getElementById("explanationEn").textContent = q.en;
+      } else {
+        fbPanel.classList.add("hidden");
+      }
+
+      // Navigation button states
+      document.getElementById("backBtn").disabled = currentIndex === 0;
+      const nextBtn = document.getElementById("nextBtn");
+      const nextLbl = document.getElementById("nextBtnLabel");
+      if (currentIndex === total - 1) {
+        nextBtn.disabled = true;
+        nextBtn.classList.add("opacity-40", "pointer-events-none");
+      } else {
+        nextBtn.disabled = false;
+        nextBtn.classList.remove("opacity-40", "pointer-events-none");
+        nextLbl.textContent = isAnswered ? "ቀጣይ ጥያቄ (Next)" : "እለፍ (Skip / Next)";
+      }
+
+      updatePaletteStyles();
+    }
+
+    // Irreversible Answer Selection
+    function handleSelectOption(optionIdx) {
+      const q = activeQuestions[currentIndex];
+      if (userAnswers[q.id] !== undefined) return; // Enforce irreversibility
+      userAnswers[q.id] = optionIdx;
+      updateLiveStats();
+      renderQuestion();
+    }
+
+    function prevQuestion() {
+      if (currentIndex > 0) {
+        currentIndex--;
+        renderQuestion();
+      }
+    }
+
+    function nextQuestion() {
+      if (currentIndex < activeQuestions.length - 1) {
+        currentIndex++;
+        renderQuestion();
+      }
+    }
+
+    function jumpToNextUnanswered() {
+      const total = activeQuestions.length;
+      for (let offset = 1; offset <= total; offset++) {
+        const candidate = (currentIndex + offset) % total;
+        if (userAnswers[activeQuestions[candidate].id] === undefined) {
+          currentIndex = candidate;
+          renderQuestion();
+          return;
+        }
+      }
+      showToast("ሁሉም ጥያቄዎች ተመልሰዋል! (All questions have been answered!)");
+    }
+
+    // Submit Workflow
+    function confirmSubmitQuiz() {
+      const answeredCount = Object.keys(userAnswers).length;
+      const total = activeQuestions.length;
+      const unanswered = total - answeredCount;
+
+      if (unanswered > 0 && !isReviewMode) {
+        document.getElementById("submitConfirmText").textContent =
+          `እስካሁን ከ ${total} ጥያቄዎች ውስጥ ${answeredCount} ብቻ መልሰዋል (${unanswered} ጥያቄዎች አልተመለሱም)። ያልተመለሱት እንደ ዜሮ ይቆጠራሉ። አሁንም ፈተናውን ማስረከብ ይፈልጋሉ? (You still have ${unanswered} unanswered question(s). Submit anyway?)`;
+        document.getElementById("submitConfirmModal").classList.remove("hidden");
+      } else {
+        finalizeSubmission();
+      }
+    }
+
+    function closeSubmitConfirm() {
+      document.getElementById("submitConfirmModal").classList.add("hidden");
+    }
+
+    function finalizeSubmission() {
+      closeSubmitConfirm();
+
+      let totalCorrect = 0;
+      let totalWrong = 0;
+      let totalUnanswered = 0;
+
+      const unitStats = {
+        1: { title: "ምዕራፍ 1 (Unit 1)", correct: 0, total: 0 },
+        2: { title: "ምዕራፍ 2 (Unit 2)", correct: 0, total: 0 },
+        3: { title: "ምዕራፍ 3 (Unit 3)", correct: 0, total: 0 }
+      };
+
+      activeQuestions.forEach(q => {
+        unitStats[q.unit].total++;
+        const ans = userAnswers[q.id];
+        if (ans === undefined) {
+          totalUnanswered++;
+        } else if (ans === q.answer) {
+          totalCorrect++;
+          unitStats[q.unit].correct++;
+        } else {
+          totalWrong++;
+        }
+      });
+
+      const totalQ = activeQuestions.length;
+      const percentage = Math.round((totalCorrect / totalQ) * 100);
+
+      // Populate Result Screen
+      document.getElementById("resName").textContent = studentInfo.name;
+      document.getElementById("resId").textContent = studentInfo.id;
+      document.getElementById("resScore").textContent = `${totalCorrect} / ${totalQ}`;
+      document.getElementById("resPercent").textContent = `${percentage}%`;
+      document.getElementById("resWrong").textContent = totalWrong;
+      document.getElementById("resUnanswered").textContent = totalUnanswered;
+
+      // Unit Breakdown Cards
+      const breakdownEl = document.getElementById("unitBreakdownContainer");
+      breakdownEl.innerHTML = "";
+      [1, 2, 3].forEach(u => {
+        const st = unitStats[u];
+        if (st.total === 0) return;
+        const uPct = Math.round((st.correct / st.total) * 100);
+        const card = document.createElement("div");
+        card.className = "bg-white border border-slate-200 rounded-xl p-3.5 shadow-xs";
+        card.innerHTML = `
+          <div class="text-xs font-extrabold text-slate-700">${st.title}</div>
+          <div class="text-lg font-extrabold text-blue-700 mt-1">${st.correct} / ${st.total} <span class="text-xs font-semibold text-slate-500">(${uPct}%)</span></div>
+          <div class="w-full bg-slate-100 h-1.5 rounded-full mt-2 overflow-hidden">
+            <div class="bg-blue-600 h-full rounded-full" style="width: ${uPct}%"></div>
+          </div>
+        `;
+        breakdownEl.appendChild(card);
+      });
+
+      // Save to Teacher Dashboard (localStorage) if not merely re-submitting in review mode
+      if (!isReviewMode) {
+        saveStudentResult({
+          name: studentInfo.name,
+          id: studentInfo.id,
+          scope: studentInfo.scope === "ALL" ? "Units 1-3" : `Unit ${studentInfo.scope}`,
+          score: `${totalCorrect}/${totalQ}`,
+          correct: totalCorrect,
+          total: totalQ,
+          percentage: percentage,
+          unit1: unitStats[1].total ? `${unitStats[1].correct}/${unitStats[1].total}` : "-",
+          unit2: unitStats[2].total ? `${unitStats[2].correct}/${unitStats[2].total}` : "-",
+          unit3: unitStats[3].total ? `${unitStats[3].correct}/${unitStats[3].total}` : "-",
+          timestamp: new Date().toLocaleString()
+        });
+      }
+
+      document.getElementById("quizScreen").classList.add("hidden");
+      document.getElementById("resultScreen").classList.remove("hidden");
+    }
+
+    function reviewQuiz() {
+      isReviewMode = true;
+      currentIndex = 0;
+      document.getElementById("resultScreen").classList.add("hidden");
+      document.getElementById("quizScreen").classList.remove("hidden");
+      renderQuestion();
+    }
+
+    function resetToStart() {
+      document.getElementById("resultScreen").classList.add("hidden");
+      document.getElementById("quizScreen").classList.add("hidden");
+      document.getElementById("startScreen").classList.remove("hidden");
+    }
+
+    // =========================================================================
+    // EMAIL SUBMISSION TO mesayferedegn2@gmail.com
+    // =========================================================================
+    function buildResultTextSummary() {
+      const scoreText = document.getElementById("resScore").textContent;
+      const pctText = document.getElementById("resPercent").textContent;
+      const wrongText = document.getElementById("resWrong").textContent;
+      const skippedText = document.getElementById("resUnanswered").textContent;
+
+      return [
+        "የሦስተኛ ክፍል አካባቢ ሳይንስ ፈተና ውጤት (Grade 3 Environmental Science Quiz Result)",
+        "------------------------------------------------------------------",
+        `ሙሉ ስም (Full Name): ${studentInfo.name}`,
+        `የተማሪ መለያ ቁጥር (Student ID): ${studentInfo.id}`,
+        `የተፈተነው ክፍል (Scope): ${studentInfo.scope === "ALL" ? "Units 1, 2 & 3 (All 90 Questions)" : "Unit " + studentInfo.scope}`,
+        `ጠቅላላ ውጤት (Final Score): ${scoreText} (${pctText})`,
+        `ስህተቶች (Incorrect): ${wrongText}`,
+        `ያልተመለሱ (Skipped): ${skippedText}`,
+        `ቀንና ሰዓት (Submitted At): ${new Date().toLocaleString()}`,
+        "------------------------------------------------------------------",
+        "Sent via YT Tutorial Center for Kids Interactive Quiz System"
+      ].join("\n");
+    }
+
+    function sendScoreEmail() {
+      const recipient = "mesayferedegn2@gmail.com";
+      const subject = encodeURIComponent(`Grade 3 Env. Science Quiz Result - ${studentInfo.name} (${studentInfo.id})`);
+      const body = encodeURIComponent(buildResultTextSummary());
+      window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+      showToast("የኢሜይል መላኪያ መተግበሪያዎ እየተከፈተ ነው... (Opening your email client...)");
+    }
+
+    function copyScoreSummary() {
+      const text = buildResultTextSummary();
+      const tempArea = document.createElement("textarea");
+      tempArea.value = text;
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand("copy");
+        showToast("የውጤት መግለጫው ተቀድቷል! (Score summary copied to clipboard!)");
+      } catch (err) {
+        showToast("መቅዳት አልተቻለም። (Could not copy text.)");
+      }
+      document.body.removeChild(tempArea);
+    }
+
+    // =========================================================================
+    // TEACHER DASHBOARD (LOCALSTORAGE PERSISTENCE & CSV EXPORT)
+    // =========================================================================
+    function getSavedResults() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveStudentResult(record) {
+      const list = getSavedResults();
+      list.unshift(record);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+    }
+
+    function openTeacherDashboard() {
+      const records = getSavedResults();
+      document.getElementById("dashTotalStudents").textContent = records.length;
+
+      if (records.length > 0) {
+        const avg = Math.round(records.reduce((acc, r) => acc + r.percentage, 0) / records.length);
+        const high = Math.max(...records.map(r => r.percentage));
+        document.getElementById("dashAvgScore").textContent = `${avg}%`;
+        document.getElementById("dashHighScore").textContent = `${high}%`;
+      } else {
+        document.getElementById("dashAvgScore").textContent = "0%";
+        document.getElementById("dashHighScore").textContent = "0%";
+      }
+
+      const tbody = document.getElementById("teacherTableBody");
+      tbody.innerHTML = "";
+
+      if (records.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="7" class="py-8 px-4 text-center text-slate-400 font-medium">
+              እስካሁን የተመዘገበ የተማሪ ውጤት የለም። (No student submissions recorded yet.)
+            </td>
+          </tr>
+        `;
+      } else {
+        records.forEach((rec, i) => {
+          const badgeColor = rec.percentage >= 75
+            ? "bg-emerald-100 text-emerald-800"
+            : rec.percentage >= 50
+              ? "bg-amber-100 text-amber-800"
+              : "bg-rose-100 text-rose-800";
+
+          const tr = document.createElement("tr");
+          tr.className = "hover:bg-slate-50 transition";
+          tr.innerHTML = `
+            <td class="py-3 px-4 font-bold text-slate-500">${i + 1}</td>
+            <td class="py-3 px-4 font-bold text-slate-900">${rec.name}</td>
+            <td class="py-3 px-4 font-mono text-xs text-slate-700">${rec.id}</td>
+            <td class="py-3 px-4 text-xs font-semibold text-slate-600">${rec.scope}</td>
+            <td class="py-3 px-4 font-extrabold text-blue-700">${rec.score}</td>
+            <td class="py-3 px-4">
+              <span class="px-2.5 py-1 rounded-full text-xs font-extrabold ${badgeColor}">${rec.percentage}%</span>
+            </td>
+            <td class="py-3 px-4 text-xs text-slate-500">${rec.timestamp}</td>
+          `;
+          tbody.appendChild(tr);
+        });
+      }
+
+      document.getElementById("teacherModal").classList.remove("hidden");
+    }
+
+    function closeTeacherDashboard() {
+      document.getElementById("teacherModal").classList.add("hidden");
+    }
+
+    function clearTeacherRecords() {
+      localStorage.removeItem(STORAGE_KEY);
+      openTeacherDashboard();
+      showToast("የተማሪዎች ውጤት መዝገብ ጸድቷል። (Teacher records cleared.)");
+    }
+
+    function exportTeacherCSV() {
+      const records = getSavedResults();
+      if (records.length === 0) {
+        showToast("ለማውረድ የተመዘገበ ውጤት የለም። (No records to export.)");
+        return;
+      }
+      const headers = ["No", "Full Name", "Student ID", "Scope", "Score", "Percentage", "Unit 1", "Unit 2", "Unit 3", "Timestamp"];
+      const rows = records.map((r, idx) => [
+        idx + 1,
+        `"${r.name.replace(/"/g, '""')}"`,
+        `"${r.id.replace(/"/g, '""')}"`,
+        `"${r.scope}"`,
+        r.score,
+        `${r.percentage}%`,
+        r.unit1,
+        r.unit2,
+        r.unit3,
+        `"${r.timestamp}"`
+      ]);
+      const csvContent = "\uFEFF" + [headers.join(","), ...rows.map(e => e.join(","))].join("\n");
+      const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "Grade3_Environmental_Science_Results.csv";
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
